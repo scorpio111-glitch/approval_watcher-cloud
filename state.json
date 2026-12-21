@@ -60,7 +60,7 @@
     "slug": "s-r-innovative-technologies",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 3
+    "internships_count": 8
   },
   "16": {
     "name": "Tiranga Aerospace",
@@ -123,7 +123,7 @@
     "slug": "knowx-innovations-pvt-ltd",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 9
+    "internships_count": 11
   },
   "29": {
     "name": "Techmiya Solutions Private Limited",
@@ -137,14 +137,7 @@
     "slug": "inventeron-technologies-and-business-solutions-llp",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 0
-  },
-  "31": {
-    "name": "SWIZOSOFT (OPC) PRIVATE LIMITED",
-    "slug": "swizosoft-opc-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 4
+    "internships_count": 7
   },
   "32": {
     "name": "EXE FACTOR ANALYTICS HUB LLP",
@@ -1306,7 +1299,7 @@
     "slug": "wizzybox-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 6
+    "internships_count": 13
   },
   "242": {
     "name": "Localview Tech Private Limited",
@@ -1875,13 +1868,6 @@
     "status_label": "Re-submitted",
     "internships_count": 5
   },
-  "392": {
-    "name": "ULTISMART INFOTECH",
-    "slug": "ultismart-infotech",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 6
-  },
   "394": {
     "name": "Bixbi Systems Pvt Ltd",
     "slug": "bixbi-systems-pvt-ltd",
@@ -1892,13 +1878,6 @@
   "395": {
     "name": "Acranton Technologies Pvt. Ltd.",
     "slug": "acranton-technologies-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
-  "396": {
-    "name": "LINQWAY TECHNIKS PRIVATE LIMITED",
-    "slug": "linqway-techniks-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 0
@@ -2183,13 +2162,6 @@
     "status_label": "Re-submitted",
     "internships_count": 3
   },
-  "474": {
-    "name": "Elewayte, a company of Realtekh Software Services Pvt Ltd",
-    "slug": "elewayte-a-company-of-realtekh-software-services-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 3
-  },
   "476": {
     "name": "Apps Avenue (OPC) Private Limited",
     "slug": "apps-avenue-opc-private-limited",
@@ -2454,7 +2426,7 @@
     "slug": "nexus-core-innovations",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 22
+    "internships_count": 21
   },
   "550": {
     "name": "Mitra Softwares",
@@ -3700,7 +3672,7 @@
     "slug": "excelr-edtech-pvt-ltd",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 25
+    "internships_count": 67
   },
   "895": {
     "name": "Infokalash Private Limited",
@@ -3903,7 +3875,7 @@
     "slug": "cogniwiretech-llp",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 1
+    "internships_count": 0
   },
   "959": {
     "name": "CADD Training centre",
@@ -4003,13 +3975,6 @@
     "status_label": "Re-submitted",
     "internships_count": 1
   },
-  "989": {
-    "name": "Indian Institute of Embedded Systems - IIES",
-    "slug": "indian-institute-of-embedded-systems-iies",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 2
-  },
   "990": {
     "name": "ALPHEA INNOVATION pvt.ltd",
     "slug": "alphea-innovation-pvtltd",
@@ -4037,13 +4002,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 1
-  },
-  "997": {
-    "name": "Multi axis innovations",
-    "slug": "multi-axis-innovations",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "999": {
     "name": "Thought Process Systems LLP",
@@ -6551,13 +6509,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "4020": {
-    "name": "Akruthi constructions and interiors",
-    "slug": "akruthi-constructions-and-interiors",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
   "4028": {
     "name": "Innomatics Research Labs",
     "slug": "innomatics-research-labs",
@@ -7125,13 +7076,6 @@
     "status_label": "Re-submitted",
     "internships_count": 3
   },
-  "6252": {
-    "name": "PRITHVI HANGARGE INSTITUTE OF TECHNOLOGY, Bidar (Unit of HAB GROUP)",
-    "slug": "prithvi-hangarge-institute-of-technology-bidar-unit-of-hab-group",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "6268": {
     "name": "Trinity Electrical Industries",
     "slug": "trinity-electrical-industries",
@@ -7299,13 +7243,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 1
-  },
-  "6770": {
-    "name": "NT SYNC EDUTECH PRIVATE LIMITED",
-    "slug": "nt-sync-edutech-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "6816": {
     "name": "eTrans Solutions Pvt. Ltd",
