@@ -55,13 +55,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "15": {
-    "name": "S R Innovative Technologies",
-    "slug": "s-r-innovative-technologies",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 8
-  },
   "16": {
     "name": "Tiranga Aerospace",
     "slug": "tiranga-aerospace",
@@ -370,13 +363,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "72": {
-    "name": "Beetle Technologies",
-    "slug": "beetle-technologies",
-    "is_under_scrutiny": true,
-    "status_label": "Published",
-    "internships_count": 0
-  },
   "73": {
     "name": "St Joseph Engineering College",
     "slug": "st-joseph-engineering-college",
@@ -438,14 +424,7 @@
     "slug": "drive-torq-mission-tech-solutions",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 0
-  },
-  "88": {
-    "name": "Cybersena(R&D) India Private Limited",
-    "slug": "cybersenard-india-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 3
+    "internships_count": 6
   },
   "90": {
     "name": "GN JERBI FOUNDATION NIDHI DST iTBI CENTER",
@@ -460,13 +439,6 @@
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 12
-  },
-  "93": {
-    "name": "VrishankSoft (OPC) PVT LTD",
-    "slug": "vrishanksoft-opc-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "94": {
     "name": "Aitch Nu Global Technologies Pvt. Ltd.",
@@ -1299,7 +1271,7 @@
     "slug": "tsiar-sports-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 7
+    "internships_count": 12
   },
   "249": {
     "name": "TRONSoftech Pvt Ltd",
@@ -1516,7 +1488,7 @@
     "slug": "codelab-systemsdataqueue-systems",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 0
+    "internships_count": 9
   },
   "299": {
     "name": "Everyneed Logistics Private Limited",
@@ -2729,13 +2701,6 @@
     "status_label": "Re-submitted",
     "internships_count": 3
   },
-  "636": {
-    "name": "Rala Infotech India Pvt. Ltd.",
-    "slug": "rala-infotech-india-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "639": {
     "name": "Spurthi Consultants Projects (OPC) Pvt Ltd",
     "slug": "spurthi-consultants-projects-opc-pvt-ltd",
@@ -3678,7 +3643,7 @@
     "name": "ILM Institute of Technology",
     "slug": "ilm-institute-of-technology",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "916": {
@@ -4913,13 +4878,6 @@
     "status_label": "Published",
     "internships_count": 1
   },
-  "1329": {
-    "name": "BISAFE (BHAIRAVI INDUSTRIALSAFETY SECURITY AND FIRE ENGINEERING)",
-    "slug": "bisafe-bhairavi-industrialsafety-security-and-fire-engineering",
-    "is_under_scrutiny": true,
-    "status_label": "Published",
-    "internships_count": 1
-  },
   "1332": {
     "name": "Behappy DigiSoft Pvt.Ltd",
     "slug": "behappy-digisoft-pvtltd",
@@ -5038,13 +4996,6 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 6
-  },
-  "1376": {
-    "name": "Glorosh International",
-    "slug": "glorosh-international",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 3
   },
   "1378": {
     "name": "Mindset",
@@ -5375,13 +5326,6 @@
     "status_label": "Re-submitted",
     "internships_count": 1
   },
-  "2734": {
-    "name": "ARCTICTERN SOLUTIONS PVT LTD",
-    "slug": "arctictern-solutions-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "2738": {
     "name": "AMBINIX VENTURES PRIVATE LIMITED",
     "slug": "ambinix-ventures-private-limited",
@@ -5430,20 +5374,6 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
-  },
-  "2773": {
-    "name": "IntrnForte Private Limited",
-    "slug": "intrnforte-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 43
-  },
-  "2775": {
-    "name": "Techxonic Innovation",
-    "slug": "techxonic-innovation",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 5
   },
   "2782": {
     "name": "3dr Axis Labs",
