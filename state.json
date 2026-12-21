@@ -485,9 +485,9 @@
   "100": {
     "name": "Karunadu Technologies Private Limited",
     "slug": "karunadu-technologies-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 6
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
   },
   "102": {
     "name": "BTI IGNITE INCUBATION COUNCIL",
@@ -599,7 +599,7 @@
     "slug": "loginware-softtec-pvt-ltd",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 3
+    "internships_count": 4
   },
   "123": {
     "name": "Krugna Technologies Private Limited",
@@ -613,13 +613,6 @@
     "slug": "tekcogent-solutions-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Published",
-    "internships_count": 1
-  },
-  "125": {
-    "name": "Crismatech Automation",
-    "slug": "crismatech-automation",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
     "internships_count": 1
   },
   "126": {
@@ -802,7 +795,7 @@
     "slug": "advaith-innovation-and-incubation-foundation",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 11
+    "internships_count": 14
   },
   "161": {
     "name": "Skillicon Technologies",
@@ -921,7 +914,7 @@
     "slug": "arlig-technologies-llp",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 4
+    "internships_count": 9
   },
   "188": {
     "name": "Pragyan SmartAI Technology LLP",
@@ -2883,13 +2876,6 @@
     "status_label": "Re-submitted",
     "internships_count": 1
   },
-  "684": {
-    "name": "Eduphoenix Solutions",
-    "slug": "eduphoenix-solutions",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 12
-  },
   "691": {
     "name": "Hi-Ideals Technolgies Pvt. Ltd.",
     "slug": "hi-ideals-technolgies-pvt-ltd",
@@ -3518,7 +3504,7 @@
     "slug": "ethnotech-academic-solutions",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 0
+    "internships_count": 2
   },
   "883": {
     "name": "CampusNext Innovations",
@@ -4122,13 +4108,6 @@
     "status_label": "Published",
     "internships_count": 1
   },
-  "1079": {
-    "name": "TrueByte Innovation LLP",
-    "slug": "truebyte-innovation-llp",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
   "1081": {
     "name": "Bharat Sanchar Nigam Ltd, Zonal Telecom Training Centre, Mysore",
     "slug": "bharat-sanchar-nigam-ltd-zonal-telecom-training-centre-mysore",
@@ -4178,13 +4157,6 @@
     "status_label": "Re-submitted",
     "internships_count": 1
   },
-  "1095": {
-    "name": "Technologics Global",
-    "slug": "technologics-global",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 3
-  },
   "1097": {
     "name": "S2C Semiconductors Private Limited",
     "slug": "s2c-semiconductors-private-limited",
@@ -4218,7 +4190,7 @@
     "slug": "dregal-i-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 0
+    "internships_count": 2
   },
   "1113": {
     "name": "CCC",
@@ -8958,13 +8930,6 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
-  },
-  "13133": {
-    "name": "Vidyasiri EV Center of excellence",
-    "slug": "vidyasiri-ev-center-of-excellence",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 5
   },
   "13135": {
     "name": "FlowZint",
