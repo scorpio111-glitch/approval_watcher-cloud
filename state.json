@@ -620,7 +620,7 @@
     "slug": "kakunje-software-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 12
+    "internships_count": 10
   },
   "118": {
     "name": "CADD MASTER DAVANAGERE",
@@ -3251,7 +3251,7 @@
     "name": "Netzwerk Ai Pvt Ltd",
     "slug": "netzwerk-ai-pvt-ltd",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 2
   },
   "769": {
@@ -3579,9 +3579,9 @@
   "850": {
     "name": "Dhiware Technologies Pvt Ltd",
     "slug": "dhiware-technologies-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 7
   },
   "851": {
     "name": "EDYGRAD ONE PVT LTD",
@@ -6234,7 +6234,7 @@
     "slug": "kiet-technologies-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 3
+    "internships_count": 2
   },
   "3473": {
     "name": "CADD MASTER DAVANAGERE",
@@ -8112,13 +8112,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "9462": {
-    "name": "Ideal Workforce Staffing Solutions Pvt Ltd",
-    "slug": "ideal-workforce-staffing-solutions-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "9491": {
     "name": "Aerosight technologies Private Limited",
     "slug": "aerosight-technologies-private-limited",
@@ -8237,13 +8230,6 @@
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 4
-  },
-  "9657": {
-    "name": "BRIGHTPLANET VENTURES PRIVATE LIMITED",
-    "slug": "brightplanet-ventures-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "9662": {
     "name": "Samvardhane technologies private limited",
