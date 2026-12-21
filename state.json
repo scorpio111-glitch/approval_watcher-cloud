@@ -480,14 +480,14 @@
     "slug": "ashtaksha-labs-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 2
+    "internships_count": 3
   },
   "100": {
     "name": "Karunadu Technologies Private Limited",
     "slug": "karunadu-technologies-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 2
+    "internships_count": 6
   },
   "102": {
     "name": "BTI IGNITE INCUBATION COUNCIL",
@@ -520,13 +520,6 @@
   "106": {
     "name": "Zenexis Solutions Private Limited",
     "slug": "zenexis-solutions-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
-  "107": {
-    "name": "BRAVYNEX ENGINEERING",
-    "slug": "bravynex-engineering",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 1
@@ -823,13 +816,6 @@
     "slug": "sumeru-global-support-solutions-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Published",
-    "internships_count": 0
-  },
-  "163": {
-    "name": "EchoBrains Technologies",
-    "slug": "echobrains-technologies",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "164": {
@@ -1159,7 +1145,7 @@
     "slug": "airobosoft-products-and-services-llp",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 2
+    "internships_count": 12
   },
   "225": {
     "name": "Prinston Smart Engineers",
@@ -1607,7 +1593,7 @@
     "slug": "rooman-technologies-ltd",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 3
+    "internships_count": 2
   },
   "344": {
     "name": "Pelwhiz Technologies Private Limited",
@@ -2141,6 +2127,13 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "497": {
+    "name": "SARUS AEROSPACE PVT LTD",
+    "slug": "sarus-aerospace-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 4
+  },
   "499": {
     "name": "Vtricks Technologies",
     "slug": "vtricks-technologies",
@@ -2294,6 +2287,13 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 1
+  },
+  "535": {
+    "name": "Ibridge360 Edtech Pvt Ltd",
+    "slug": "ibridge360-edtech-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
   },
   "536": {
     "name": "ARK Infosolutions Private Limited",
@@ -2841,13 +2841,6 @@
     "status_label": "Re-submitted",
     "internships_count": 2
   },
-  "676": {
-    "name": "Vstand4U Solutions",
-    "slug": "vstand4u-solutions",
-    "is_under_scrutiny": true,
-    "status_label": "Published",
-    "internships_count": 3
-  },
   "677": {
     "name": "SUMDRAGROFOODS",
     "slug": "sumdragrofoods",
@@ -2960,13 +2953,6 @@
     "status_label": "Published",
     "internships_count": 6
   },
-  "706": {
-    "name": "Hitesh Lahoti Associates",
-    "slug": "hitesh-lahoti-associates",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
   "709": {
     "name": "Agrifence Gateway Private Limited",
     "slug": "agrifence-gateway-private-limited",
@@ -3050,13 +3036,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
-  },
-  "730": {
-    "name": "Sysmatic Automation",
-    "slug": "sysmatic-automation",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
   },
   "732": {
     "name": "Linkzie Technologies Private Limited",
@@ -3156,6 +3135,13 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "772": {
+    "name": "VAYUVYA RAKSHA SOLUTIONS PRIVATE LIMITED",
+    "slug": "vayuvya-raksha-solutions-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
+  },
   "773": {
     "name": "Winman Software India LLP",
     "slug": "winman-software-india-llp",
@@ -3175,13 +3161,6 @@
     "slug": "skilldunia",
     "is_under_scrutiny": true,
     "status_label": "Published",
-    "internships_count": 0
-  },
-  "779": {
-    "name": "EduCADD Learning Solutions Private Limited",
-    "slug": "educadd-learning-solutions-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "781": {
@@ -3862,6 +3841,13 @@
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 11
+  },
+  "984": {
+    "name": "Prasuti Technologies Pvt Ltd",
+    "slug": "prasuti-technologies-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
   },
   "985": {
     "name": "Navinod Technologies LLP",
@@ -4633,13 +4619,6 @@
     "status_label": "Published",
     "internships_count": 1
   },
-  "1253": {
-    "name": "TORUS SOLUTIONS",
-    "slug": "torus-solutions",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "1255": {
     "name": "Cambridge Institute of Technology North Campus",
     "slug": "cambridge-institute-of-technology-north-campus",
@@ -5158,6 +5137,13 @@
     "status_label": "Re-submitted",
     "internships_count": 2
   },
+  "1442": {
+    "name": "MAIORA IT SERVICES AND CONSULTING PRIVATE LIMITED",
+    "slug": "maiora-it-services-and-consulting-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
+  },
   "1443": {
     "name": "Motocontrols PVT. LTD.",
     "slug": "motocontrols-pvt-ltd",
@@ -5375,6 +5361,13 @@
     "status_label": "Published",
     "internships_count": 1
   },
+  "2778": {
+    "name": "EXPERIMIND LABS PRIVATE LIMITED",
+    "slug": "experimind-labs-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "2782": {
     "name": "3dr Axis Labs",
     "slug": "3dr-axis-labs",
@@ -5430,6 +5423,13 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 1
+  },
+  "2807": {
+    "name": "Cravita Technologies India Private Limited",
+    "slug": "cravita-technologies-india-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
   },
   "2808": {
     "name": "Codevice Solution Pvt Ltd.",
@@ -6250,6 +6250,13 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "3896": {
+    "name": "RGSM BUILDERS PRIVATE LIMITED",
+    "slug": "rgsm-builders-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "3902": {
     "name": "INNOVISION BUILDING SAFETY & SECURITY PVT LTD",
     "slug": "innovision-building-safety-security-pvt-ltd",
@@ -6404,6 +6411,13 @@
     "status_label": "Published",
     "internships_count": 1
   },
+  "4161": {
+    "name": "Heatron Industrial Heaters",
+    "slug": "heatron-industrial-heaters",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "4216": {
     "name": "Docketrun Tech Pvt Ltd.",
     "slug": "docketrun-tech-pvt-ltd",
@@ -6459,6 +6473,13 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
+  },
+  "4347": {
+    "name": "MIT Services",
+    "slug": "mit-services",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
   },
   "4361": {
     "name": "SIEBEN SOLDAT WORLDWIDE EDUCATION PRIVATE LIMITED",
@@ -6548,6 +6569,13 @@
     "name": "Neokisan Innovations Pvt Ltd",
     "slug": "neokisan-innovations-pvt-ltd",
     "is_under_scrutiny": true,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "4550": {
+    "name": "TP Vision India Private Limited",
+    "slug": "tp-vision-india-private-limited",
+    "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
   },
@@ -6835,7 +6863,7 @@
     "name": "Voltron Power Consultants",
     "slug": "voltron-power-consultants",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "5323": {
@@ -6985,12 +7013,26 @@
     "status_label": "Published",
     "internships_count": 1
   },
+  "6362": {
+    "name": "ELVA TECH",
+    "slug": "elva-tech",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
+  },
   "6364": {
     "name": "Greets Building Services pvt ltd",
     "slug": "greets-building-services-pvt-ltd",
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
+  },
+  "6365": {
+    "name": "VITVARA TECHNOLOGIES",
+    "slug": "vitvara-technologies",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
   },
   "6397": {
     "name": "Manch Technologies Pvt. Ltd.",
@@ -7005,6 +7047,13 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
+  },
+  "6402": {
+    "name": "Black Olive Ventures Private Limited",
+    "slug": "black-olive-ventures-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
   },
   "6422": {
     "name": "FlutterFlirt Pvt Ltd.",
@@ -7083,6 +7132,13 @@
     "status_label": "Re-submitted",
     "internships_count": 2
   },
+  "6760": {
+    "name": "Cynaris Solutions Private Limited",
+    "slug": "cynaris-solutions-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
+  },
   "6764": {
     "name": "Dr APJ Abdul Kalam Research Foundation",
     "slug": "dr-apj-abdul-kalam-research-foundation",
@@ -7110,6 +7166,13 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 1
+  },
+  "6824": {
+    "name": "Vanora Robots Pvt Ltd",
+    "slug": "vanora-robots-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 4
   },
   "6831": {
     "name": "DIGITALCLOUDS IOT PRIVATE LIMITED",
@@ -7216,6 +7279,13 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "7195": {
+    "name": "MARKET BIRD",
+    "slug": "market-bird",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "7203": {
     "name": "LogicHive Solutions Pvt Ltd",
     "slug": "logichive-solutions-pvt-ltd",
@@ -7229,6 +7299,13 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 1
+  },
+  "7237": {
+    "name": "INTERNLIFT INDIA TECHNOLOGY",
+    "slug": "internlift-india-technology",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
   },
   "7292": {
     "name": "Manikaran Power LTD.",
@@ -7388,6 +7465,20 @@
     "name": "JustBreathe - Beinnature Consultancy Pvt Ltd",
     "slug": "justbreathe-beinnature-consultancy-pvt-ltd",
     "is_under_scrutiny": true,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "7791": {
+    "name": "A3HITECH SOFTWARE AND CONSULTING SERVICES",
+    "slug": "a3hitech-software-and-consulting-services",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "7819": {
+    "name": "Mecwin Green Propulsions Pvt Ltd",
+    "slug": "mecwin-green-propulsions-pvt-ltd",
+    "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
   },
@@ -7650,6 +7741,13 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "8768": {
+    "name": "Ayu Devices Private Limited",
+    "slug": "ayu-devices-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
   "8790": {
     "name": "ABCG Pvt. Ltd.",
     "slug": "abcg-pvt-ltd",
@@ -7895,6 +7993,13 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "9480": {
+    "name": "Square Engineering Works",
+    "slug": "square-engineering-works",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
+  },
   "9491": {
     "name": "Aerosight technologies Private Limited",
     "slug": "aerosight-technologies-private-limited",
@@ -8098,6 +8203,13 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "9804": {
+    "name": "Kreisson Turnkey Solutions Pvt Ltd",
+    "slug": "kreisson-turnkey-solutions-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
+  },
   "9888": {
     "name": "Analogica Software Development Pvt.Ltd",
     "slug": "analogica-software-development-pvtltd",
@@ -8147,6 +8259,13 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "10072": {
+    "name": "ME-RIISE FOUNDATION",
+    "slug": "me-riise-foundation",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 4
+  },
   "10073": {
     "name": "Mecwin Technologies India Pvt Ltd",
     "slug": "mecwin-technologies-india-pvt-ltd",
@@ -8182,6 +8301,13 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "10556": {
+    "name": "Codespace Solutions",
+    "slug": "codespace-solutions",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 4
+  },
   "10706": {
     "name": "Koding Tree ( A Unit of KRK IT Solutions Private Limited)",
     "slug": "koding-tree-a-unit-of-krk-it-solutions-private-limited",
@@ -8210,6 +8336,13 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "11091": {
+    "name": "Snow-Zoe Technologies Private Limited",
+    "slug": "snow-zoe-technologies-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "11125": {
     "name": "Udyoga Access",
     "slug": "udyoga-access",
@@ -8223,6 +8356,13 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 4
+  },
+  "11810": {
+    "name": "RTM Tech Services",
+    "slug": "rtm-tech-services",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
   },
   "11877": {
     "name": "EDU VANTAGE PRIVATE LIMITED",
@@ -8245,6 +8385,13 @@
     "status_label": "Published",
     "internships_count": 9
   },
+  "12008": {
+    "name": "TECH VEDHU ACADEMY PRIVATE LIMITED",
+    "slug": "tech-vedhu-academy-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
+  },
   "12107": {
     "name": "Destination Career",
     "slug": "destination-career",
@@ -8258,6 +8405,20 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 3
+  },
+  "12128": {
+    "name": "Adsync Marketing Technologies",
+    "slug": "adsync-marketing-technologies",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
+  },
+  "12133": {
+    "name": "BuziBrAIns",
+    "slug": "buzibrains",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
   },
   "12148": {
     "name": "Onerisetechnology",
@@ -8273,6 +8434,27 @@
     "status_label": "Re-submitted",
     "internships_count": 14
   },
+  "12182": {
+    "name": "Spacious Homes Construction LLP",
+    "slug": "spacious-homes-construction-llp",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12185": {
+    "name": "Bluewingstax Llp",
+    "slug": "bluewingstax-llp",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12195": {
+    "name": "Kundan Engineering Works",
+    "slug": "kundan-engineering-works",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "12198": {
     "name": "ATRISI - Applied Technology Research Institute for Social Impact",
     "slug": "atrisi-applied-technology-research-institute-for-social-impact",
@@ -8280,12 +8462,33 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "12275": {
+    "name": "Analytics Career Connect",
+    "slug": "analytics-career-connect",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12282": {
+    "name": "SITHAFAL TECHNOLOGIES PRIVATE LIMITED",
+    "slug": "sithafal-technologies-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "12295": {
     "name": "ARKESH Technology Private Limited",
     "slug": "arkesh-technology-private-limited",
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 5
+  },
+  "12317": {
+    "name": "CODE ORIGIN.AI",
+    "slug": "code-originai",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
   },
   "12318": {
     "name": "Mindflix360 Technologies Pvt Ltd",
@@ -8301,6 +8504,41 @@
     "status_label": "Published",
     "internships_count": 16
   },
+  "12367": {
+    "name": "Key Sustainability Solutions Pvt Ltd",
+    "slug": "key-sustainability-solutions-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12392": {
+    "name": "Amstag Tech Pvt Ltd",
+    "slug": "amstag-tech-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
+  },
+  "12429": {
+    "name": "Blue Planet Infosolutions India Pvt. Ltd.",
+    "slug": "blue-planet-infosolutions-india-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12439": {
+    "name": "CYBOTZ TECHNOLOGY PRIVATE LIMITED",
+    "slug": "cybotz-technology-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12444": {
+    "name": "CYBRCEN TECHNOLOGY SOLUTIONS PVT LTD",
+    "slug": "cybrcen-technology-solutions-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "12450": {
     "name": "Adzye Technologies Pvt Ltd",
     "slug": "adzye-technologies-pvt-ltd",
@@ -8315,9 +8553,37 @@
     "status_label": "Published",
     "internships_count": 11
   },
+  "12460": {
+    "name": "Edhash Academy Private Limited",
+    "slug": "edhash-academy-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
+  },
+  "12513": {
+    "name": "Parrophins Private Ltd",
+    "slug": "parrophins-private-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "12520": {
     "name": "JC Industries",
     "slug": "jc-industries",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12525": {
+    "name": "S4U Technologies",
+    "slug": "s4u-technologies",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 4
+  },
+  "12527": {
+    "name": "Marconics Innovative Technologies LLP",
+    "slug": "marconics-innovative-technologies-llp",
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
@@ -8329,12 +8595,40 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "12540": {
+    "name": "Driptas sparkle Yields Pvt Ltd",
+    "slug": "driptas-sparkle-yields-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12553": {
+    "name": "LKT Digitech Pvt Ltd",
+    "slug": "lkt-digitech-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12559": {
+    "name": "Sierra Learning Academy Private Limited",
+    "slug": "sierra-learning-academy-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "12563": {
     "name": "VisionAstraa AI Systems",
     "slug": "visionastraa-ai-systems",
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 4
+  },
+  "12565": {
+    "name": "SUNVARUN TECHNOLOGIES PRIVATE LIMITED",
+    "slug": "sunvarun-technologies-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
   },
   "12566": {
     "name": "SHENGEN TECHNOLOGIES",
@@ -8343,12 +8637,61 @@
     "status_label": "Published",
     "internships_count": 8
   },
+  "12590": {
+    "name": "Edsol Informatics Pvt LTd",
+    "slug": "edsol-informatics-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "12596": {
+    "name": "Seaverse Research and Development LLP",
+    "slug": "seaverse-research-and-development-llp",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 5
+  },
   "12633": {
     "name": "CloudSynergy Technologies LLP",
     "slug": "cloudsynergy-technologies-llp",
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 4
+  },
+  "12637": {
+    "name": "ZWIFTY PRIVATE LIMITED",
+    "slug": "zwifty-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12638": {
+    "name": "Skillhacc Edtech Private Limited",
+    "slug": "skillhacc-edtech-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
+  },
+  "12643": {
+    "name": "FRIDRICK CYBER TECH",
+    "slug": "fridrick-cyber-tech",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
+  },
+  "12660": {
+    "name": "Skillflow Learning Private Limited",
+    "slug": "skillflow-learning-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12664": {
+    "name": "SandLogic Technologies Pvt Ltd",
+    "slug": "sandlogic-technologies-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
   },
   "12673": {
     "name": "SankalpIQ Technologies Private Limited",
@@ -8357,12 +8700,75 @@
     "status_label": "Published",
     "internships_count": 2
   },
+  "12695": {
+    "name": "IMTDA INFOTECH (OPC) PRIVATE LIMITED",
+    "slug": "imtda-infotech-opc-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12696": {
+    "name": "Subhanu Technologies and Solutions Private Limited",
+    "slug": "subhanu-technologies-and-solutions-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12710": {
+    "name": "Allians Prolearn Private Limited",
+    "slug": "allians-prolearn-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12715": {
+    "name": "SR' S ADYAPAN EDUTECH PRIVATE LIMITED",
+    "slug": "sr-s-adyapan-edutech-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12717": {
+    "name": "Clavrit Digital Solutions Pvt Ltd",
+    "slug": "clavrit-digital-solutions-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12737": {
+    "name": "Any creators",
+    "slug": "any-creators",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "12745": {
+    "name": "Securethings.Ai Private Limited",
+    "slug": "securethingsai-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
+  },
+  "12750": {
+    "name": "Vithamas Technologies Pvt Ltd",
+    "slug": "vithamas-technologies-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "12773": {
     "name": "EQUALHIRE LOGITECH INDIA PVT LTD",
     "slug": "equalhire-logitech-india-pvt-ltd",
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
+  },
+  "12860": {
+    "name": "Zoople Technologies",
+    "slug": "zoople-technologies",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
   },
   "12862": {
     "name": "Pledgor Networks Pvt Ltd",
@@ -8413,6 +8819,13 @@
     "status_label": "Published",
     "internships_count": 1
   },
+  "12902": {
+    "name": "COPG Global",
+    "slug": "copg-global",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
+  },
   "12920": {
     "name": "Apprikart Digital Solutions Pvt Ltd",
     "slug": "apprikart-digital-solutions-pvt-ltd",
@@ -8441,6 +8854,13 @@
     "status_label": "Published",
     "internships_count": 1
   },
+  "12952": {
+    "name": "CanaraTechLabs",
+    "slug": "canaratechlabs",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
+  },
   "12963": {
     "name": "WISDOMKRAFT EDUTECH SERVICES PRIVATE LIMITED",
     "slug": "wisdomkraft-edutech-services-private-limited",
@@ -8462,6 +8882,13 @@
     "status_label": "Published",
     "internships_count": 1
   },
+  "13015": {
+    "name": "Aiepoch Technologies Private Limited",
+    "slug": "aiepoch-technologies-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "13022": {
     "name": "Salezline Technologies",
     "slug": "salezline-technologies",
@@ -8476,6 +8903,13 @@
     "status_label": "Published",
     "internships_count": 1
   },
+  "13054": {
+    "name": "SARVAM INFRASTRUCTURE",
+    "slug": "sarvam-infrastructure",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
   "13060": {
     "name": "Cosmic Compliance Test Lab Private Limited",
     "slug": "cosmic-compliance-test-lab-private-limited",
@@ -8483,12 +8917,40 @@
     "status_label": "Published",
     "internships_count": 1
   },
+  "13062": {
+    "name": "Ganglia Technologies Private Limited",
+    "slug": "ganglia-technologies-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
   "13094": {
     "name": "Rekindle data analytics pvt ltd",
     "slug": "rekindle-data-analytics-pvt-ltd",
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
+  },
+  "13097": {
+    "name": "Northernsky properties pvt ltd",
+    "slug": "northernsky-properties-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "13099": {
+    "name": "Naksha Tech Pvt Ltd",
+    "slug": "naksha-tech-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "13101": {
+    "name": "ZippMat Private limited",
+    "slug": "zippmat-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
   },
   "13113": {
     "name": "SIAN Angels & Innovation Hub Pvt Ltd",
@@ -8503,6 +8965,13 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 5
+  },
+  "13135": {
+    "name": "FlowZint",
+    "slug": "flowzint",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
   },
   "13167": {
     "name": "IBS Fintech India Private Limited",
@@ -8525,12 +8994,26 @@
     "status_label": "Published",
     "internships_count": 2
   },
+  "13197": {
+    "name": "ARKAVE ADVANCED ENGINEERING SOLUTIONS PRIVATE LIMITED",
+    "slug": "arkave-advanced-engineering-solutions-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
   "13213": {
     "name": "Royal Electricals",
     "slug": "royal-electricals",
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
+  },
+  "13218": {
+    "name": "CoreFree Pvt Ltd",
+    "slug": "corefree-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
   },
   "13224": {
     "name": "SOUTHSIDE STUDIO",
@@ -8539,9 +9022,58 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "13229": {
+    "name": "Topper Shiksha",
+    "slug": "topper-shiksha",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
   "13233": {
     "name": "Aadeepra Rail Assure Private Limited",
     "slug": "aadeepra-rail-assure-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "13236": {
+    "name": "Zenark Techlabs Private limited",
+    "slug": "zenark-techlabs-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "13279": {
+    "name": "Pixamount Innovation",
+    "slug": "pixamount-innovation",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "13285": {
+    "name": "WINSOFT SOLUTIONS",
+    "slug": "winsoft-solutions",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "13286": {
+    "name": "Kramay Enterprises Private Limited",
+    "slug": "kramay-enterprises-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "13387": {
+    "name": "REM Workers Private Limited",
+    "slug": "rem-workers-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "13393": {
+    "name": "JS Network Communicaton",
+    "slug": "js-network-communicaton",
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 0
@@ -8559,5 +9091,61 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 2
+  },
+  "13424": {
+    "name": "Pragniv AI OPC Private Limited",
+    "slug": "pragniv-ai-opc-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "13425": {
+    "name": "Seoak Innovations Private Limited",
+    "slug": "seoak-innovations-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "13437": {
+    "name": "Drivaa Retail Utility Network",
+    "slug": "drivaa-retail-utility-network",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "13454": {
+    "name": "PrivacyLedger (Kimbha Analytics Private Limited )",
+    "slug": "privacyledger-kimbha-analytics-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "13455": {
+    "name": "InMovidu Technology",
+    "slug": "inmovidu-technology",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "13461": {
+    "name": "Ninetron Tech LLP",
+    "slug": "ninetron-tech-llp",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "13508": {
+    "name": "Celeris Creative Agency LLP",
+    "slug": "celeris-creative-agency-llp",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "13515": {
+    "name": "FuturePro",
+    "slug": "futurepro",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 0
   }
 }
