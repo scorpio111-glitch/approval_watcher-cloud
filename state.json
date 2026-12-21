@@ -270,7 +270,7 @@
     "slug": "nettur-technical-training-foundation",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 6
+    "internships_count": 14
   },
   "56": {
     "name": "NTTF Bangalore Training Centre, Peenya Campus",
@@ -291,7 +291,7 @@
     "slug": "jss-ev-coe-centre-for-mobility-research-and-innovation",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 0
+    "internships_count": 2
   },
   "59": {
     "name": "Amruta Institute of Engineering and Management Sciences Bidai",
@@ -396,7 +396,7 @@
     "slug": "best-at-pesu",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 2
+    "internships_count": 7
   },
   "76": {
     "name": "VPA Technologies",
@@ -1224,13 +1224,6 @@
     "status_label": "Published",
     "internships_count": 1
   },
-  "228": {
-    "name": "Search Creators Pvt. Ltd",
-    "slug": "search-creators-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "229": {
     "name": "Alar Innovations Pvt Ltd",
     "slug": "alar-innovations-pvt-ltd",
@@ -1593,7 +1586,7 @@
     "slug": "tech-mantra",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 4
+    "internships_count": 15
   },
   "328": {
     "name": "Sumukha Infotech",
@@ -1720,13 +1713,6 @@
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 0
-  },
-  "362": {
-    "name": "Apponix Technologies Private Limited",
-    "slug": "apponix-technologies-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 3
   },
   "364": {
     "name": "Webyfy IoT Private Limited",
@@ -3639,13 +3625,6 @@
     "status_label": "Published",
     "internships_count": 1
   },
-  "891": {
-    "name": "Ligand Software Solutions",
-    "slug": "ligand-software-solutions",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
   "893": {
     "name": "Agamya Cyber Tech",
     "slug": "agamya-cyber-tech",
@@ -3826,7 +3805,7 @@
     "slug": "glowlogics-solutions-pvt-ltd",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 10
+    "internships_count": 12
   },
   "950": {
     "name": "Univate Solutions",
@@ -4175,7 +4154,7 @@
     "name": "Unisol Academy",
     "slug": "unisol-academy",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 2
   },
   "1066": {
@@ -5687,7 +5666,7 @@
     "name": "SN INFO SYSTEMS",
     "slug": "sn-info-systems",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 3
   },
   "2930": {
@@ -6031,7 +6010,7 @@
     "slug": "learn-at-one",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 2
+    "internships_count": 4
   },
   "3295": {
     "name": "Adversity Solutions",
@@ -6172,13 +6151,6 @@
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 2
-  },
-  "3473": {
-    "name": "CADD MASTER DAVANAGERE",
-    "slug": "cadd-master-davanagere",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "3476": {
     "name": "GND Solutions India Pvt Ltd",
@@ -7403,7 +7375,7 @@
     "slug": "softflix",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 2
+    "internships_count": 0
   },
   "7443": {
     "name": "ADARSH GROUP",
