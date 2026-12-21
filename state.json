@@ -333,7 +333,7 @@
     "slug": "global-designs-isct-group",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 25
+    "internships_count": 22
   },
   "67": {
     "name": "4semi technology",
@@ -895,13 +895,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "185": {
-    "name": "Rlogic  Technologies",
-    "slug": "rlogic-technologies",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "186": {
     "name": "Welcome to KGTTI Belagavi Training Centre – Belagavi.",
     "slug": "welcome-to-kgtti-belagavi-training-centre-belagavi",
@@ -921,14 +914,7 @@
     "slug": "pragyan-smartai-technology-llp",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 2
-  },
-  "190": {
-    "name": "JCE Innovation and Entrepreneurship Foundation",
-    "slug": "jce-innovation-and-entrepreneurship-foundation",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
+    "internships_count": 4
   },
   "191": {
     "name": "KARNATAKA GERMAN TECHNICAL TRAINING INSTITUTE HUBBALLI (KGTTI).",
@@ -1033,7 +1019,7 @@
     "slug": "igeeks-technologies",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 1
+    "internships_count": 6
   },
   "208": {
     "name": "Karnataka German Technical Training Institute (KGTTI) Mangaluru",
@@ -1088,7 +1074,7 @@
     "name": "Dscape.AI Private Limited",
     "slug": "dscapeai-private-limited",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 3
   },
   "217": {
@@ -1985,13 +1971,6 @@
     "slug": "ira-magnetix-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Published",
-    "internships_count": 0
-  },
-  "453": {
-    "name": "RankBook Learning and Software Solutions Pvt Ltd",
-    "slug": "rankbook-learning-and-software-solutions-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "456": {
@@ -3919,13 +3898,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "1005": {
-    "name": "Logic Cells Technologies",
-    "slug": "logic-cells-technologies",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "1008": {
     "name": "SANRADIANCE TECHNOLOGIES BANGALORE PVT LIMITED",
     "slug": "sanradiance-technologies-bangalore-pvt-limited",
@@ -3966,7 +3938,7 @@
     "slug": "persevex-education-consultancy-llp",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 0
+    "internships_count": 2
   },
   "1025": {
     "name": "Climetaverse",
