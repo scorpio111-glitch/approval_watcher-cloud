@@ -3233,13 +3233,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "802": {
-    "name": "Festiva Moments",
-    "slug": "festiva-moments",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 5
-  },
   "803": {
     "name": "averixis solutions",
     "slug": "averixis-solutions",
@@ -4456,7 +4449,7 @@
     "slug": "clickcrawl-media-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 2
+    "internships_count": 1
   },
   "1216": {
     "name": "R M CONSULTANTS",
