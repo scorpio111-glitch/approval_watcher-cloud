@@ -166,20 +166,25 @@ function buildEvents(previous, current) {
   for (const [id, company] of current) {
     const old = previous.get(id);
     if (!old) {
-      events.newCompany.push(company);
+      if (!company.is_under_scrutiny) {
+        events.newCompany.push(company);
+      }
       continue;
     }
 
-    if (
+    const approved =
       (old.is_under_scrutiny && !company.is_under_scrutiny) ||
-      (old.status_label !== "Published" && company.status_label === "Published")
-    ) {
+      (old.status_label !== "Published" && company.status_label === "Published");
+    if (approved) {
       events.approved.push(company);
+      continue;
     }
-    if (old.internships_count === 0 && company.internships_count > 0) {
-      events.opened.push(company);
-    } else if (company.internships_count > old.internships_count) {
-      events.increased.push(company);
+    if (!company.is_under_scrutiny) {
+      if (old.internships_count === 0 && company.internships_count > 0) {
+        events.opened.push(company);
+      } else if (company.internships_count > old.internships_count) {
+        events.increased.push(company);
+      }
     }
   }
 
@@ -194,14 +199,17 @@ function escapeHtml(value) {
     .replaceAll('"', "&quot;");
 }
 
-function makeMessageChunks(title, companies) {
+function makeMessageChunks(title, companies, includeInternshipsCount = false) {
   const chunks = [];
   let message = title;
 
   for (const company of companies) {
     const name = escapeHtml(company.name.replace(/[\r\n]+/g, " ").trim());
+    const label = includeInternshipsCount
+      ? `${name} (${company.internships_count} internships)`
+      : name;
     const url = `https://vtu.internyet.in/companies/${encodeURIComponent(company.slug)}`;
-    const line = `\n<a href="${url}">${name}</a>`;
+    const line = `\n<a href="${url}">${label}</a>`;
 
     if (title.length + line.length > MAX_MESSAGE_LENGTH) {
       throw new Error("A company alert exceeds Telegram's message limit");
@@ -220,7 +228,18 @@ function makeMessageChunks(title, companies) {
   return chunks;
 }
 
-async function sendTelegramMessage(text, token, chatId) {
+function makeTelegramError(status, description, retryAfter) {
+  const error = new Error("Telegram alert failed");
+  error.status = status;
+  error.description = description;
+  error.retryAfter = retryAfter;
+  error.isParseError = /can't parse entities|parse entities|parse error/i.test(
+    description,
+  );
+  return error;
+}
+
+async function sendTelegramMessage(text, token, chatId, useHtml = true) {
   let response;
   try {
     response = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
@@ -229,20 +248,75 @@ async function sendTelegramMessage(text, token, chatId) {
       body: JSON.stringify({
         chat_id: chatId,
         text,
-        parse_mode: "HTML",
+        ...(useHtml ? { parse_mode: "HTML" } : {}),
         disable_web_page_preview: true,
       }),
     });
   } catch {
-    throw new Error("Could not send Telegram alert");
+    throw makeTelegramError(null, "Network request failed");
   }
 
-  if (!response.ok) {
-    throw new Error(`Telegram alert failed with HTTP ${response.status}`);
-  }
   const result = await response.json().catch(() => null);
-  if (!result?.ok) {
-    throw new Error("Telegram rejected an alert");
+  if (!response.ok || !result?.ok) {
+    throw makeTelegramError(
+      response.status,
+      typeof result?.description === "string"
+        ? result.description
+        : "Telegram returned an invalid response",
+      result?.parameters?.retry_after,
+    );
+  }
+}
+
+function makePlainTextMessage(message) {
+  return message
+    .replace(/<a\b[^>]*>(.*?)<\/a>/gi, "$1")
+    .replaceAll("&lt;", "<")
+    .replaceAll("&gt;", ">")
+    .replaceAll("&quot;", '"')
+    .replaceAll("&amp;", "&");
+}
+
+function safeTelegramDescription(description, token) {
+  return description
+    .replaceAll(
+      `https://api.telegram.org/bot${token}/sendMessage`,
+      "[REDACTED URL]",
+    )
+    .replaceAll(token, "[REDACTED]")
+    .replace(/[\r\n]+/g, " ");
+}
+
+async function sendTelegramMessageWithRetries(message, token, chatId) {
+  let text = message;
+  let useHtml = true;
+
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
+    try {
+      await sendTelegramMessage(text, token, chatId, useHtml);
+      return;
+    } catch (error) {
+      const status = error.status ?? "unavailable";
+      const description = safeTelegramDescription(error.description, token);
+      console.error(`Telegram alert failed (HTTP ${status}): ${description}`);
+
+      if (error.isParseError && useHtml) {
+        text = makePlainTextMessage(message);
+        useHtml = false;
+      }
+
+      if (attempt === 3) {
+        throw new Error("Telegram alert failed after 3 attempts");
+      }
+      if (
+        error.status === 429 &&
+        typeof error.retryAfter === "number" &&
+        Number.isFinite(error.retryAfter) &&
+        error.retryAfter >= 0
+      ) {
+        await sleep(Math.min(error.retryAfter, 30) * 1000);
+      }
+    }
   }
 }
 
@@ -255,6 +329,7 @@ async function sendAlerts(events) {
     { key: "increased", title: "📈 Internships increased" },
     { key: "newCompany", title: "🆕 New companies" },
   ];
+  let sentMessage = false;
 
   for (const { key, title } of categories) {
     if (events[key].length === 0) {
@@ -264,8 +339,17 @@ async function sendAlerts(events) {
       throw new Error("Telegram secrets are required to send alerts");
     }
 
-    for (const message of makeMessageChunks(title, events[key])) {
-      await sendTelegramMessage(message, token, chatId);
+    const messages = makeMessageChunks(
+      title,
+      events[key],
+      key === "approved",
+    );
+    for (let index = 0; index < messages.length; index += 1) {
+      if (sentMessage) {
+        await sleep(1000);
+      }
+      await sendTelegramMessageWithRetries(messages[index], token, chatId);
+      sentMessage = true;
     }
   }
 }
