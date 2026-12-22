@@ -2958,7 +2958,7 @@
     "slug": "government-tool-room-training-centre-gttc",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 180
+    "internships_count": 187
   },
   "721": {
     "name": "NANOQUEST",
@@ -8427,6 +8427,13 @@
     "status_label": "Published",
     "internships_count": 5
   },
+  "12316": {
+    "name": "Jivamruta Media and Communications (JMAC)",
+    "slug": "jivamruta-media-and-communications-jmac",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 9
+  },
   "12317": {
     "name": "CODE ORIGIN.AI",
     "slug": "code-originai",
@@ -8735,6 +8742,13 @@
     "status_label": "Published",
     "internships_count": 1
   },
+  "12867": {
+    "name": "SIRENA AI SYSTEMS PRIVATE LIMITED",
+    "slug": "sirena-ai-systems-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 5
+  },
   "12872": {
     "name": "MRITTIKA AGRO TECH LLP",
     "slug": "mrittika-agro-tech-llp",
@@ -8902,6 +8916,13 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
+  },
+  "13133": {
+    "name": "Vidyasiri EV Center of excellence",
+    "slug": "vidyasiri-ev-center-of-excellence",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 5
   },
   "13135": {
     "name": "FlowZint",
