@@ -1607,7 +1607,7 @@
     "slug": "internsloom-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 1
+    "internships_count": 0
   },
   "356": {
     "name": "Rectopage",
@@ -6338,7 +6338,7 @@
     "name": "VTU's Centre for Brain Research(VTU-CBR), Mysuru",
     "slug": "vtus-centre-for-brain-researchvtu-cbr-mysuru",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 1
   },
   "4056": {
@@ -7228,7 +7228,7 @@
     "slug": "market-bird",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 1
+    "internships_count": 0
   },
   "7203": {
     "name": "LogicHive Solutions Pvt Ltd",
