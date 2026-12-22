@@ -746,7 +746,7 @@
     "slug": "global-source-industrial-automation",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 2
+    "internships_count": 3
   },
   "152": {
     "name": "Centre of Excellence in Design (D-CoE), Indian Institute of Science (IISc)",
@@ -1482,6 +1482,13 @@
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 0
+  },
+  "316": {
+    "name": "ALGORITHMS 365 TECHNOLOGIES LLP",
+    "slug": "algorithms-365-technologies-llp",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
   },
   "319": {
     "name": "Gully System Pvt Ltd",
@@ -3105,7 +3112,7 @@
     "slug": "vayuvya-raksha-solutions-private-limited",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 2
+    "internships_count": 0
   },
   "773": {
     "name": "Winman Software India LLP",
@@ -3362,9 +3369,9 @@
   "833": {
     "name": "Kundur Constructions Pvt Ltd",
     "slug": "kundur-constructions-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 3
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 5
   },
   "834": {
     "name": "CodingCup Labs",
@@ -4290,13 +4297,6 @@
     "status_label": "Re-submitted",
     "internships_count": 1
   },
-  "1164": {
-    "name": "Besant Technologies (A Unit of BDreamz Global Solutions Pvt)",
-    "slug": "besant-technologies-a-unit-of-bdreamz-global-solutions-pvt",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
   "1166": {
     "name": "ISM UNIV (INTERNATIONAL SERVICE MACHINE PVT LTD)",
     "slug": "ism-univ-international-service-machine-pvt-ltd",
@@ -4722,7 +4722,7 @@
     "slug": "technofly-solutions-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 14
+    "internships_count": 18
   },
   "1303": {
     "name": "Mugrody Constructions",
@@ -5549,13 +5549,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 1
-  },
-  "2950": {
-    "name": "cantercadd kalaburagi",
-    "slug": "cantercadd-kalaburagi",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 4
   },
   "2953": {
     "name": "Laneway India Enterprises Private Limited",
@@ -6873,13 +6866,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "6241": {
-    "name": "WINNER DESIGN SOLUTIONS LLP12",
-    "slug": "winner-design-solutions-llp12",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 5
-  },
   "6243": {
     "name": "Skipp",
     "slug": "skipp",
@@ -7916,13 +7902,6 @@
     "status_label": "Re-submitted",
     "internships_count": 3
   },
-  "9448": {
-    "name": "Chiac ASI (Panchasutra Ltd)",
-    "slug": "chiac-asi-panchasutra-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "9451": {
     "name": "Samvid Buildtech Pvt Ltd",
     "slug": "samvid-buildtech-pvt-ltd",
@@ -8831,7 +8810,7 @@
     "slug": "x-spark-academy-private-limited",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 0
+    "internships_count": 2
   },
   "13009": {
     "name": "MM CONSTRUCTION",
