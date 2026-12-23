@@ -2153,7 +2153,7 @@
     "slug": "qspiders",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 16
+    "internships_count": 8
   },
   "507": {
     "name": "MEDINIS Eduphygital-BMS School of Architecture",
@@ -5344,7 +5344,7 @@
     "name": "Formaculture",
     "slug": "formaculture",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "2806": {
@@ -6899,7 +6899,7 @@
     "slug": "m-pro9-pvt-ltd",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 5
+    "internships_count": 3
   },
   "6330": {
     "name": "InnAccel Technologies Private Limited",
@@ -9070,5 +9070,12 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
+  },
+  "13714": {
+    "name": "VTU - SEEL INTERNSHIP",
+    "slug": "vtu-seel-internship",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 53
   }
 }
