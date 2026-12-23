@@ -1403,7 +1403,7 @@
     "name": "Cybermotion Technologies Pvt. Ltd.",
     "slug": "cybermotion-technologies-pvt-ltd",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 1
   },
   "279": {
@@ -2810,7 +2810,7 @@
     "name": "Nano Stream Technologies",
     "slug": "nano-stream-technologies",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 4
   },
   "675": {
@@ -6316,9 +6316,9 @@
   "4044": {
     "name": "VTU's Centre for Brain Research(VTU-CBR), Mysuru",
     "slug": "vtus-centre-for-brain-researchvtu-cbr-mysuru",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 6
   },
   "4056": {
     "name": "QuantumNeuron Technologies",
@@ -9070,6 +9070,13 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
+  },
+  "13701": {
+    "name": "VTU Centre of Excellence in Cybersecurity Lab Connect",
+    "slug": "vtu-centre-of-excellence-in-cybersecurity-lab-connect",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 5
   },
   "13714": {
     "name": "VTU - SEEL INTERNSHIP",
