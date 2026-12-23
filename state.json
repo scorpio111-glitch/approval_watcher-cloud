@@ -1326,7 +1326,7 @@
     "name": "Preflex Solutions Pvt Ltd",
     "slug": "preflex-solutions-pvt-ltd",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "267": {
@@ -6296,7 +6296,7 @@
     "name": "Nelvian Solutions",
     "slug": "nelvian-solutions",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "4031": {
@@ -6500,7 +6500,7 @@
     "slug": "tp-vision-india-private-limited",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 1
+    "internships_count": 0
   },
   "4553": {
     "name": "Autotronics services private Limited",
@@ -7221,7 +7221,7 @@
     "slug": "internlift-india-technology",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 3
+    "internships_count": 2
   },
   "7292": {
     "name": "Manikaran Power LTD.",
