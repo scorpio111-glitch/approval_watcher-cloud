@@ -300,26 +300,12 @@
     "status_label": "Published",
     "internships_count": 14
   },
-  "61": {
-    "name": "ERA Foundation",
-    "slug": "era-foundation",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 18
-  },
   "62": {
     "name": "Abhyudaya Softech LLP",
     "slug": "abhyudaya-softech-llp",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 5
-  },
-  "63": {
-    "name": "TAKEITEASY ENGINEERS",
-    "slug": "takeiteasy-engineers",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 4
   },
   "64": {
     "name": "SP4 AMEYA INNOVATION LABS PRIVATE LIMITED",
@@ -1483,13 +1469,6 @@
     "status_label": "Re-submitted",
     "internships_count": 0
   },
-  "316": {
-    "name": "ALGORITHMS 365 TECHNOLOGIES LLP",
-    "slug": "algorithms-365-technologies-llp",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 2
-  },
   "319": {
     "name": "Gully System Pvt Ltd",
     "slug": "gully-system-pvt-ltd",
@@ -2015,13 +1994,6 @@
     "status_label": "Published",
     "internships_count": 1
   },
-  "464": {
-    "name": "Global Quest Technologies",
-    "slug": "global-quest-technologies",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 13
-  },
   "467": {
     "name": "INTERNZ LEARN PRIVATE LIMITED",
     "slug": "internz-learn-private-limited",
@@ -2329,13 +2301,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
-  },
-  "549": {
-    "name": "Nexus Core Innovations",
-    "slug": "nexus-core-innovations",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 21
   },
   "550": {
     "name": "Mitra Softwares",
@@ -3471,13 +3436,6 @@
     "status_label": "Re-submitted",
     "internships_count": 0
   },
-  "868": {
-    "name": "Ethnotech Academic Solutions",
-    "slug": "ethnotech-academic-solutions",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 2
-  },
   "883": {
     "name": "CampusNext Innovations",
     "slug": "campusnext-innovations",
@@ -3512,13 +3470,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
-  },
-  "894": {
-    "name": "ExcelR Edtech Pvt Ltd",
-    "slug": "excelr-edtech-pvt-ltd",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 67
   },
   "895": {
     "name": "Infokalash Private Limited",
@@ -4422,13 +4373,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 2
-  },
-  "1211": {
-    "name": "Skyllx Technologies Pvt Ltd.",
-    "slug": "skyllx-technologies-pvt-ltd",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 12
   },
   "1212": {
     "name": "BioEdge Solutions",
@@ -6312,13 +6256,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 1
-  },
-  "4044": {
-    "name": "VTU's Centre for Brain Research(VTU-CBR), Mysuru",
-    "slug": "vtus-centre-for-brain-researchvtu-cbr-mysuru",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 6
   },
   "4056": {
     "name": "QuantumNeuron Technologies",
@@ -8392,13 +8329,6 @@
     "status_label": "Published",
     "internships_count": 5
   },
-  "12316": {
-    "name": "Jivamruta Media and Communications (JMAC)",
-    "slug": "jivamruta-media-and-communications-jmac",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 9
-  },
   "12317": {
     "name": "CODE ORIGIN.AI",
     "slug": "code-originai",
@@ -8707,13 +8637,6 @@
     "status_label": "Published",
     "internships_count": 1
   },
-  "12867": {
-    "name": "SIRENA AI SYSTEMS PRIVATE LIMITED",
-    "slug": "sirena-ai-systems-private-limited",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 5
-  },
   "12872": {
     "name": "MRITTIKA AGRO TECH LLP",
     "slug": "mrittika-agro-tech-llp",
@@ -8881,13 +8804,6 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
-  },
-  "13133": {
-    "name": "Vidyasiri EV Center of excellence",
-    "slug": "vidyasiri-ev-center-of-excellence",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 5
   },
   "13135": {
     "name": "FlowZint",
@@ -9070,19 +8986,5 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
-  },
-  "13701": {
-    "name": "VTU Centre of Excellence in Cybersecurity Lab Connect",
-    "slug": "vtu-centre-of-excellence-in-cybersecurity-lab-connect",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 5
-  },
-  "13714": {
-    "name": "VTU - SEEL INTERNSHIP",
-    "slug": "vtu-seel-internship",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 53
   }
 }
