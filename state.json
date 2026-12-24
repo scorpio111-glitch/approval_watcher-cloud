@@ -34,13 +34,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "9": {
-    "name": "SILICON MICROSYSTEMS",
-    "slug": "silicon-microsystems",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 9
-  },
   "10": {
     "name": "Scontinent Technologies Private Limited",
     "slug": "scontinent-technologies-private-limited",
@@ -59,7 +52,7 @@
     "name": "Tiranga Aerospace",
     "slug": "tiranga-aerospace",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 2
   },
   "17": {
@@ -501,7 +494,7 @@
     "slug": "itie-knowledge-solutions",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 2
+    "internships_count": 1
   },
   "106": {
     "name": "Zenexis Solutions Private Limited",
@@ -1599,7 +1592,7 @@
     "name": "Rectopage",
     "slug": "rectopage",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 2
   },
   "358": {
@@ -1991,7 +1984,7 @@
     "name": "OptimusLogic Systems India Private Limited",
     "slug": "optimuslogic-systems-india-private-limited",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 1
   },
   "469": {
@@ -8446,7 +8439,7 @@
     "slug": "vlsi-core-tech-institute",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 0
+    "internships_count": 3
   },
   "12540": {
     "name": "Driptas sparkle Yields Pvt Ltd",
