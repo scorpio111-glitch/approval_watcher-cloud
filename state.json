@@ -326,7 +326,7 @@
     "slug": "vtus-vrif",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 11
+    "internships_count": 10
   },
   "70": {
     "name": "Yenepoya Instittute of Technology",
@@ -1248,8 +1248,8 @@
   "257": {
     "name": "Curiosense Innovations Private Limited",
     "slug": "curiosense-innovations-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
     "internships_count": 10
   },
   "258": {
@@ -8761,7 +8761,7 @@
     "slug": "cosmic-compliance-test-lab-private-limited",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 1
+    "internships_count": 0
   },
   "13062": {
     "name": "Ganglia Technologies Private Limited",
