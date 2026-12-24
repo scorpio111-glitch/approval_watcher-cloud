@@ -155,6 +155,10 @@ async function readSavedState() {
   }
 }
 
+// Alert rules:
+// - approved: the scrutiny flag went from true to false (status_label is ignored,
+//   because "Published" / "Re-submitted" do not mean approved)
+// - opened / increased / new company: only for companies that are approved now
 function buildEvents(previous, current) {
   const events = {
     approved: [],
@@ -165,6 +169,7 @@ function buildEvents(previous, current) {
 
   for (const [id, company] of current) {
     const old = previous.get(id);
+
     if (!old) {
       if (!company.is_under_scrutiny) {
         events.newCompany.push(company);
@@ -172,13 +177,11 @@ function buildEvents(previous, current) {
       continue;
     }
 
-    const approved =
-      (old.is_under_scrutiny && !company.is_under_scrutiny) ||
-      (old.status_label !== "Published" && company.status_label === "Published");
-    if (approved) {
+    if (old.is_under_scrutiny === true && company.is_under_scrutiny === false) {
       events.approved.push(company);
       continue;
     }
+
     if (!company.is_under_scrutiny) {
       if (old.internships_count === 0 && company.internships_count > 0) {
         events.opened.push(company);
@@ -205,8 +208,9 @@ function makeMessageChunks(title, companies, includeInternshipsCount = false) {
 
   for (const company of companies) {
     const name = escapeHtml(company.name.replace(/[\r\n]+/g, " ").trim());
+    const count = company.internships_count;
     const label = includeInternshipsCount
-      ? `${name} (${company.internships_count} internships)`
+      ? `${name} (${count} ${count === 1 ? "internship" : "internships"})`
       : name;
     const url = `https://vtu.internyet.in/companies/${encodeURIComponent(company.slug)}`;
     const line = `\n<a href="${url}">${label}</a>`;
@@ -268,9 +272,10 @@ async function sendTelegramMessage(text, token, chatId, useHtml = true) {
   }
 }
 
+// Plain-text fallback: keep the link by writing "Name - URL" instead of an HTML anchor.
 function makePlainTextMessage(message) {
   return message
-    .replace(/<a\b[^>]*>(.*?)<\/a>/gi, "$1")
+    .replace(/<a\b[^>]*href="([^"]*)"[^>]*>(.*?)<\/a>/gi, "$2 - $1")
     .replaceAll("&lt;", "<")
     .replaceAll("&gt;", ">")
     .replaceAll("&quot;", '"')
@@ -308,6 +313,7 @@ async function sendTelegramMessageWithRetries(message, token, chatId) {
       if (attempt === 3) {
         throw new Error("Telegram alert failed after 3 attempts");
       }
+
       if (
         error.status === 429 &&
         typeof error.retryAfter === "number" &&
@@ -315,6 +321,8 @@ async function sendTelegramMessageWithRetries(message, token, chatId) {
         error.retryAfter >= 0
       ) {
         await sleep(Math.min(error.retryAfter, 30) * 1000);
+      } else {
+        await sleep(1000);
       }
     }
   }
@@ -368,7 +376,9 @@ async function main() {
   const current = await fetchSnapshot();
   const saved = await readSavedState();
 
-  if (!saved.exists) {
+  // Missing or empty state.json: save a baseline and send nothing,
+  // so an empty file can never trigger a flood of alerts.
+  if (!saved.exists || saved.snapshot.size === 0) {
     await saveSnapshot(current);
     console.log("Baseline saved; no alerts sent.");
     return;
