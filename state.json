@@ -2762,7 +2762,7 @@
     "slug": "the-web-people-llp",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 6
+    "internships_count": 5
   },
   "673": {
     "name": "Nano Stream Technologies",
@@ -5177,6 +5177,13 @@
     "slug": "sahynex-techsolutions-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
+    "internships_count": 1
+  },
+  "2734": {
+    "name": "ARCTICTERN SOLUTIONS PVT LTD",
+    "slug": "arctictern-solutions-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
     "internships_count": 1
   },
   "2738": {
