@@ -2167,7 +2167,7 @@
     "slug": "softmusk-info-pvt-ltd",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 1
+    "internships_count": 3
   },
   "519": {
     "name": "FindInbox Pvt Ltd",
@@ -2286,7 +2286,7 @@
     "slug": "anspro-technologies",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 0
+    "internships_count": 2
   },
   "547": {
     "name": "Yadagiri Information Technologies Private Limited",
@@ -8363,6 +8363,13 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 2
+  },
+  "12399": {
+    "name": "Visvesvaraya Technological University, Department of Electronics and Communication Engineering, Belagavi",
+    "slug": "visvesvaraya-technological-university-department-of-electronics-and-communication-engineering-belagavi",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
   },
   "12429": {
     "name": "Blue Planet Infosolutions India Pvt. Ltd.",
