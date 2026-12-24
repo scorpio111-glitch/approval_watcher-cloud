@@ -1117,7 +1117,7 @@
     "slug": "prinston-smart-engineers",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 2
+    "internships_count": 7
   },
   "226": {
     "name": "Appzoy Technologies Pvt. Ltd.",
@@ -1994,13 +1994,6 @@
     "status_label": "Published",
     "internships_count": 1
   },
-  "467": {
-    "name": "INTERNZ LEARN PRIVATE LIMITED",
-    "slug": "internz-learn-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 8
-  },
   "469": {
     "name": "Cyber Lancers Pvt Ltd",
     "slug": "cyber-lancers-pvt-ltd",
@@ -2027,7 +2020,7 @@
     "slug": "naknih-softlabs-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 3
+    "internships_count": 6
   },
   "476": {
     "name": "Apps Avenue (OPC) Private Limited",
@@ -2767,9 +2760,9 @@
   "671": {
     "name": "The Web People LLP",
     "slug": "the-web-people-llp",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 6
   },
   "673": {
     "name": "Nano Stream Technologies",
