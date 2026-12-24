@@ -326,7 +326,7 @@
     "slug": "vtus-vrif",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 10
+    "internships_count": 8
   },
   "70": {
     "name": "Yenepoya Instittute of Technology",
@@ -6034,8 +6034,8 @@
     "internships_count": 1
   },
   "3740": {
-    "name": "Excerpt Teachnologies pvt ltd",
-    "slug": "excerpt-teachnologies-pvt-ltd",
+    "name": "Excerpt Technologies pvt ltd",
+    "slug": "excerpt-technologies-pvt-ltd",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 8
