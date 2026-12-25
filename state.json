@@ -1427,13 +1427,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "298": {
-    "name": "CodeLab Systems[Dataqueue Systems]",
-    "slug": "codelab-systemsdataqueue-systems",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 9
-  },
   "299": {
     "name": "Everyneed Logistics Private Limited",
     "slug": "everyneed-logistics-private-limited",
@@ -1735,13 +1728,6 @@
     "status_label": "Published",
     "internships_count": 5
   },
-  "391": {
-    "name": "WINSUN GLOBAL TECH PVT LTD",
-    "slug": "winsun-global-tech-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 5
-  },
   "394": {
     "name": "Bixbi Systems Pvt Ltd",
     "slug": "bixbi-systems-pvt-ltd",
@@ -1983,9 +1969,9 @@
   "462": {
     "name": "OptimusLogic Systems India Private Limited",
     "slug": "optimuslogic-systems-india-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
   },
   "469": {
     "name": "Cyber Lancers Pvt Ltd",
