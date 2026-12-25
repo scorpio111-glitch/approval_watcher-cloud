@@ -1502,7 +1502,7 @@
     "slug": "edutainer",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 39
+    "internships_count": 47
   },
   "333": {
     "name": "Impulse VLSI",
@@ -2097,7 +2097,7 @@
     "slug": "qspiders",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 16
+    "internships_count": 17
   },
   "507": {
     "name": "MEDINIS Eduphygital-BMS School of Architecture",
@@ -4707,6 +4707,13 @@
     "name": "Behappy DigiSoft Pvt.Ltd",
     "slug": "behappy-digisoft-pvtltd",
     "is_under_scrutiny": true,
+    "status_label": "Published",
+    "internships_count": 0
+  },
+  "1333": {
+    "name": "TieOppConnect Private Limited",
+    "slug": "tieoppconnect-private-limited",
+    "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 0
   },
@@ -7451,7 +7458,7 @@
     "name": "Pride Digitals",
     "slug": "pride-digitals",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 1
   },
   "8324": {
