@@ -515,7 +515,7 @@
     "slug": "incanto-dynamics-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 9
+    "internships_count": 12
   },
   "110": {
     "name": "ATOM",
@@ -620,7 +620,7 @@
     "slug": "irobo-automation-pvt-ltd",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 5
+    "internships_count": 6
   },
   "130": {
     "name": "Ada Lovelace software Private Limted",
@@ -1999,7 +1999,7 @@
     "slug": "naknih-softlabs-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 6
+    "internships_count": 7
   },
   "476": {
     "name": "Apps Avenue (OPC) Private Limited",
@@ -8475,6 +8475,13 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 8
+  },
+  "12589": {
+    "name": "TechShikSha Foundation for Young Minds",
+    "slug": "techshiksha-foundation-for-young-minds",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 5
   },
   "12590": {
     "name": "Edsol Informatics Pvt LTd",
