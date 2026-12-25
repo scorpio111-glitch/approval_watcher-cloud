@@ -93,8 +93,10 @@ async function fetchSnapshot() {
 
     for (const company of body.data) {
       const { id, snapshot: companySnapshot } = validateCompany(company, page);
+      // The list can shift while we scan (companies get added), so the same
+      // company may show up on two pages. Keep the first copy and move on.
       if (snapshot.has(id)) {
-        throw new Error(`Duplicate company id on page ${page}`);
+        continue;
       }
       snapshot.set(id, companySnapshot);
     }
