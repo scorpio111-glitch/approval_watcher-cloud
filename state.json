@@ -2785,20 +2785,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "681": {
-    "name": "KaroStartup Technology India Pvt Ltd",
-    "slug": "karostartup-technology-india-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
-  "682": {
-    "name": "BharatOne Services and Affiliates Private Limited",
-    "slug": "bharatone-services-and-affiliates-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "684": {
     "name": "Eduphoenix Solutions",
     "slug": "eduphoenix-solutions",
@@ -2811,7 +2797,7 @@
     "slug": "hi-ideals-technolgies-pvt-ltd",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 1
+    "internships_count": 3
   },
   "693": {
     "name": "Govt. Tool Room & Training Centre - Maddur",
@@ -2840,13 +2826,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 1
-  },
-  "697": {
-    "name": "RKSMG EXPERT IT SOLUTION LLP",
-    "slug": "rksmg-expert-it-solution-llp",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "698": {
     "name": "Innovascape LLP",
@@ -2931,13 +2910,6 @@
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 5
-  },
-  "724": {
-    "name": "ELEATION",
-    "slug": "eleation",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "727": {
     "name": "I-Tech Institute",
