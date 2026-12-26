@@ -3569,13 +3569,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "921": {
-    "name": "cnc web world technologies pvt ltd",
-    "slug": "cnc-web-world-technologies-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "922": {
     "name": "BPG Renewables Pvt Ltd",
     "slug": "bpg-renewables-pvt-ltd",
@@ -3583,25 +3576,11 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "924": {
-    "name": "Stellite Engineering Services",
-    "slug": "stellite-engineering-services",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "926": {
     "name": "Manomaya AI Systems Private Limited",
     "slug": "manomaya-ai-systems-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Published",
-    "internships_count": 0
-  },
-  "930": {
-    "name": "MicroDegree Education Private Limited",
-    "slug": "microdegree-education-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "932": {
