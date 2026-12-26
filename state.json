@@ -158,7 +158,7 @@
     "slug": "medini-technologies",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 17
+    "internships_count": 23
   },
   "38": {
     "name": "MindMatrix",
@@ -1515,7 +1515,7 @@
     "name": "Impulse VLSI",
     "slug": "impulse-vlsi",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "334": {
@@ -2251,7 +2251,7 @@
     "slug": "ark-infosolutions-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 0
+    "internships_count": 1
   },
   "537": {
     "name": "Topper IAS",
@@ -9305,6 +9305,20 @@
   "13810": {
     "name": "VTU-COE-Software Design(SDR) based Next Generation Communication System Design",
     "slug": "vtu-coe-software-designsdr-based-next-generation-communication-system-design",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "13812": {
+    "name": "VTU CoE in Cyber Security and Forensics",
+    "slug": "vtu-coe-in-cyber-security-and-forensics",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "13814": {
+    "name": "VTU COE in Nanotechnology and devices",
+    "slug": "vtu-coe-in-nanotechnology-and-devices",
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
