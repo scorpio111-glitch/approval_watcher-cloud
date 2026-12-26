@@ -109,7 +109,7 @@
     "slug": "knowx-innovations-pvt-ltd",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 11
+    "internships_count": 7
   },
   "29": {
     "name": "Techmiya Solutions Private Limited",
@@ -1509,7 +1509,7 @@
     "slug": "edutainer",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 46
+    "internships_count": 24
   },
   "333": {
     "name": "Impulse VLSI",
@@ -3092,6 +3092,13 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 4
+  },
+  "777": {
+    "name": "MR.TECHLAB LLP",
+    "slug": "mrtechlab-llp",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
   },
   "778": {
     "name": "Skilldunia",
@@ -8803,7 +8810,7 @@
     "slug": "hierroshield-pvt-ltd",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 2
+    "internships_count": 1
   },
   "12876": {
     "name": "SAAMYAPSYNCE AI PRIVATE LIMITED",
