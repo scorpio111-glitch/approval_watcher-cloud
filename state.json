@@ -2981,13 +2981,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "737": {
-    "name": "Rise Infotech",
-    "slug": "rise-infotech",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
   "743": {
     "name": "Valuacion India Inc",
     "slug": "valuacion-india-inc",
@@ -3021,7 +3014,7 @@
     "slug": "sgbit-consultancy-services-belagavi",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 0
+    "internships_count": 1
   },
   "756": {
     "name": "Leksa Lighting Technologies Pvt.Ltd.",
