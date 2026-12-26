@@ -13,13 +13,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "4": {
-    "name": "CADMAXX EDTECH PVT LTD",
-    "slug": "cadmaxx-edtech-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 6
-  },
   "6": {
     "name": "BETA CAE Systems India Pvt Ltd",
     "slug": "beta-cae-systems-india-pvt-ltd",
@@ -53,7 +46,7 @@
     "slug": "tiranga-aerospace",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 1
+    "internships_count": 2
   },
   "17": {
     "name": "Megamind Studios LLP",
@@ -236,13 +229,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
-  },
-  "53": {
-    "name": "Learners Byte",
-    "slug": "learners-byte",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
   },
   "54": {
     "name": "Virabh Research Solutions &amp; Consultancy Pvt. Ltd.",
@@ -1020,13 +1006,6 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 3
-  },
-  "211": {
-    "name": "PYGENICARC",
-    "slug": "pygenicarc",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 2
   },
   "212": {
     "name": "Karnataka German Technical Training Institutes (KGTTI) Mysuru",
@@ -2799,13 +2778,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "679": {
-    "name": "CloudFrame Technologies",
-    "slug": "cloudframe-technologies",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "680": {
     "name": "STRINT TECHNOLOGIES PRIVATE LIMITED",
     "slug": "strint-technologies-private-limited",
@@ -3163,13 +3135,6 @@
     "status_label": "Published",
     "internships_count": 2
   },
-  "791": {
-    "name": "RubyQode",
-    "slug": "rubyqode",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
   "793": {
     "name": "GONAGOOR TECHNOLOGY SOLUTIONS",
     "slug": "gonagoor-technology-solutions",
@@ -3247,13 +3212,6 @@
     "status_label": "Published",
     "internships_count": 6
   },
-  "811": {
-    "name": "Ascend Career",
-    "slug": "ascend-career",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
   "812": {
     "name": "LST RGINNOTECH PVT LTD",
     "slug": "lst-rginnotech-pvt-ltd",
@@ -3268,40 +3226,12 @@
     "status_label": "Re-submitted",
     "internships_count": 5
   },
-  "815": {
-    "name": "Rachana Enercare",
-    "slug": "rachana-enercare",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
-  "817": {
-    "name": "Skillhigh",
-    "slug": "skillhigh",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "819": {
     "name": "Saraswat Software Solutions Pvt Ltd",
     "slug": "saraswat-software-solutions-pvt-ltd",
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
-  },
-  "820": {
-    "name": "Elevate Labs",
-    "slug": "elevate-labs",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
-  "821": {
-    "name": "Vijayalaxmi Gears",
-    "slug": "vijayalaxmi-gears",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 2
   },
   "822": {
     "name": "Sihi IT Solutions",
@@ -8894,7 +8824,7 @@
     "slug": "aiepoch-technologies-private-limited",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 1
+    "internships_count": 0
   },
   "13022": {
     "name": "Salezline Technologies",
