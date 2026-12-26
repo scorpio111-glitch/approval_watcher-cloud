@@ -3868,7 +3868,7 @@
     "slug": "sanradiance-technologies-bangalore-pvt-limited",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 1
+    "internships_count": 41
   },
   "1010": {
     "name": "Fresher Profiles Private Limited",
@@ -4881,9 +4881,9 @@
   "1378": {
     "name": "Mindsetcraft Labs Pvt Ltd",
     "slug": "mindsetcraft-labs-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 6
   },
   "1384": {
     "name": "WIF MART",
