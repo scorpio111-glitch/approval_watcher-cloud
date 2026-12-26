@@ -3866,8 +3866,8 @@
   "1008": {
     "name": "SANRADIANCE TECHNOLOGIES BANGALORE PVT LIMITED",
     "slug": "sanradiance-technologies-bangalore-pvt-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
     "internships_count": 1
   },
   "1010": {
