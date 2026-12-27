@@ -7972,13 +7972,6 @@
     "status_label": "Published",
     "internships_count": 2
   },
-  "9888": {
-    "name": "Analogica Software Development Pvt.Ltd",
-    "slug": "analogica-software-development-pvtltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 10
-  },
   "9973": {
     "name": "Celsior Technologies Pvt. Ltd.",
     "slug": "celsior-technologies-pvt-ltd",
@@ -8027,20 +8020,6 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 4
-  },
-  "10073": {
-    "name": "Mecwin Technologies India Pvt Ltd",
-    "slug": "mecwin-technologies-india-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 2
-  },
-  "10322": {
-    "name": "Gesix Solutions Private Limited",
-    "slug": "gesix-solutions-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 2
   },
   "10356": {
     "name": "Nagu Corporate Private Limited",
