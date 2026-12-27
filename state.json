@@ -6303,7 +6303,7 @@
     "name": "Singularity Automobiles Private limited",
     "slug": "singularity-automobiles-private-limited",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 1
   },
   "4475": {
@@ -7881,13 +7881,6 @@
     "status_label": "Published",
     "internships_count": 4
   },
-  "9662": {
-    "name": "Samvardhane technologies private limited",
-    "slug": "samvardhane-technologies-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "9674": {
     "name": "Rotary Electronics Pvt Limited",
     "slug": "rotary-electronics-pvt-limited",
@@ -7907,7 +7900,7 @@
     "slug": "cadvin-technologies-india-pvt-ltd",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 0
+    "internships_count": 2
   },
   "9686": {
     "name": "Maven Silicon Pvt. Ltd.",
