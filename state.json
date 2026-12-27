@@ -2225,26 +2225,12 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "536": {
-    "name": "ARK Infosolutions Private Limited",
-    "slug": "ark-infosolutions-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "537": {
     "name": "Topper IAS",
     "slug": "topper-ias",
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 1
-  },
-  "540": {
-    "name": "S G B Design Solutions",
-    "slug": "s-g-b-design-solutions",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "541": {
     "name": "CIPSA TEC INDIA PVT LTD TUMKUR",
@@ -2280,20 +2266,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
-  },
-  "550": {
-    "name": "Mitra Softwares",
-    "slug": "mitra-softwares",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 2
-  },
-  "552": {
-    "name": "Tescom Technologies Private Limited",
-    "slug": "tescom-technologies-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 5
   },
   "553": {
     "name": "Orkla India Ltd",
@@ -2595,13 +2567,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
-  },
-  "630": {
-    "name": "VLSIGuru Learning Private Limited",
-    "slug": "vlsiguru-learning-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 4
   },
   "631": {
     "name": "OPQ Tech Pvt Ltd",
