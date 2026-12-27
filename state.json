@@ -298,7 +298,7 @@
     "slug": "global-designs-isct-group",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 22
+    "internships_count": 19
   },
   "67": {
     "name": "4semi technology",
@@ -5151,13 +5151,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "2926": {
-    "name": "SN INFO SYSTEMS",
-    "slug": "sn-info-systems",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 3
-  },
   "2930": {
     "name": "BYNA CONSTRUCTIONS",
     "slug": "byna-constructions",
@@ -5206,13 +5199,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 2
-  },
-  "2963": {
-    "name": "iHub IT Solutions",
-    "slug": "ihub-it-solutions",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "2966": {
     "name": "Hamsavata IoT LLP",
@@ -5396,13 +5382,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "3196": {
-    "name": "Bareddys Private Limited",
-    "slug": "bareddys-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
   "3209": {
     "name": "Green Concept Enginnering Consultant. Private Limited",
     "slug": "green-concept-enginnering-consultant-private-limited",
@@ -5443,7 +5422,7 @@
     "slug": "vsm-software-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 0
+    "internships_count": 1
   },
   "3280": {
     "name": "Unidemy Global Private Limited",
@@ -5548,7 +5527,7 @@
     "slug": "moodlakatte-institute-of-technology",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 0
+    "internships_count": 2
   },
   "3351": {
     "name": "PKM Sustainable Tech Solutions LLP",
@@ -5646,13 +5625,6 @@
     "slug": "gangavadi-constructions-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Published",
-    "internships_count": 1
-  },
-  "3490": {
-    "name": "Anthropic Softwares Pvt Ltd",
-    "slug": "anthropic-softwares-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
     "internships_count": 1
   },
   "3493": {
@@ -8201,7 +8173,7 @@
     "slug": "techshiksha-foundation-for-young-minds",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 5
+    "internships_count": 4
   },
   "12590": {
     "name": "Edsol Informatics Pvt LTd",
