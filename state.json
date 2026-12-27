@@ -3359,13 +3359,6 @@
     "status_label": "Re-submitted",
     "internships_count": 3
   },
-  "960": {
-    "name": "Vidwat Associates",
-    "slug": "vidwat-associates",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "961": {
     "name": "Metiskill Global Solutions Pvt Ltd",
     "slug": "metiskill-global-solutions-pvt-ltd",
@@ -3386,13 +3379,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
-  },
-  "967": {
-    "name": "Alvyn Devices Private Limited",
-    "slug": "alvyn-devices-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
   },
   "968": {
     "name": "S D CONSTRUCTIONS",
@@ -3442,13 +3428,6 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 2
-  },
-  "985": {
-    "name": "Navinod Technologies LLP",
-    "slug": "navinod-technologies-llp",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "988": {
     "name": "Amp tech",
@@ -3673,13 +3652,6 @@
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 8
-  },
-  "1062": {
-    "name": "Unisol Academy",
-    "slug": "unisol-academy",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 2
   },
   "1066": {
     "name": "UNNATHI ENTERPRISES.",
