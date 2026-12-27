@@ -1777,13 +1777,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "406": {
-    "name": "SPARKTECH INNOVATIONS",
-    "slug": "sparktech-innovations",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
   "407": {
     "name": "JYESTA CORPORATE ENTITY (OPC) PRIVATE LIMITED",
     "slug": "jyesta-corporate-entity-opc-private-limited",
@@ -1796,13 +1789,6 @@
     "slug": "i3qube-software-and-consulting",
     "is_under_scrutiny": true,
     "status_label": "Published",
-    "internships_count": 0
-  },
-  "409": {
-    "name": "AIML SolutionsNow LLP",
-    "slug": "aiml-solutionsnow-llp",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "411": {
@@ -1881,13 +1867,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
-  },
-  "434": {
-    "name": "unique technologies",
-    "slug": "unique-technologies",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
   },
   "441": {
     "name": "Saeyon Innovations LLP",
@@ -2015,26 +1994,12 @@
     "status_label": "Re-submitted",
     "internships_count": 0
   },
-  "478": {
-    "name": "FUDO Technologies Private Limited",
-    "slug": "fudo-technologies-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
   "482": {
     "name": "Ignisforma Private Limited",
     "slug": "ignisforma-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 1
-  },
-  "488": {
-    "name": "JumpWhere Solutions LLP",
-    "slug": "jumpwhere-solutions-llp",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "491": {
     "name": "Gray logix",
@@ -2167,13 +2132,6 @@
     "slug": "vinncraft-software-pvt-ltd",
     "is_under_scrutiny": true,
     "status_label": "Published",
-    "internships_count": 0
-  },
-  "522": {
-    "name": "VARIDHI STAFFING INDIA PRIVATE LIMITED",
-    "slug": "varidhi-staffing-india-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "523": {
