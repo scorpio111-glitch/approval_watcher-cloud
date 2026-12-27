@@ -4129,26 +4129,12 @@
     "status_label": "Published",
     "internships_count": 1
   },
-  "1231": {
-    "name": "KALPATARU INTERIOR AND BUILDERS",
-    "slug": "kalpataru-interior-and-builders",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "1236": {
     "name": "Infra Support Engineering Consultants Pvt Ltd",
     "slug": "infra-support-engineering-consultants-pvt-ltd",
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
-  },
-  "1237": {
-    "name": "Centre of Excellence - Software Testing",
-    "slug": "centre-of-excellence-software-testing",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
   },
   "1238": {
     "name": "Vivitron Energy Private Limited",
@@ -4465,13 +4451,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "1345": {
-    "name": "OCTAKAIGON BOCK PRIVATE LIMITED",
-    "slug": "octakaigon-bock-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
   "1350": {
     "name": "CHALUKYA TECHNOLOGIES PRIVATE LIMITED",
     "slug": "chalukya-technologies-private-limited",
@@ -4668,13 +4647,6 @@
     "status_label": "Published",
     "internships_count": 1
   },
-  "1431": {
-    "name": "Robomanthan Pvt Ltd",
-    "slug": "robomanthan-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 9
-  },
   "1433": {
     "name": "SMLR CONSTRUCTIONS",
     "slug": "smlr-constructions",
@@ -4744,13 +4716,6 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 2
-  },
-  "1449": {
-    "name": "AWESOME E-BAZAAR INDIA PRIVATE LIMITED",
-    "slug": "awesome-e-bazaar-india-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
   },
   "1450": {
     "name": "Undergrads [Legal - Bbrown]",
@@ -4892,13 +4857,6 @@
     "status_label": "Published",
     "internships_count": 1
   },
-  "2738": {
-    "name": "AMBINIX VENTURES PRIVATE LIMITED",
-    "slug": "ambinix-ventures-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "2739": {
     "name": "Precision engineering consultant",
     "slug": "precision-engineering-consultant",
@@ -5023,13 +4981,6 @@
     "slug": "sthavishtah",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 0
-  },
-  "2811": {
-    "name": "SCAN AI PRIVATE LIMITED",
-    "slug": "scan-ai-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "2812": {
