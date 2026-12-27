@@ -1357,13 +1357,6 @@
     "status_label": "Published",
     "internships_count": 1
   },
-  "278": {
-    "name": "Cybermotion Technologies Pvt. Ltd.",
-    "slug": "cybermotion-technologies-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 1
-  },
   "279": {
     "name": "Nakash Infotec",
     "slug": "nakash-infotec",
@@ -1433,20 +1426,6 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 7
-  },
-  "315": {
-    "name": "NOTARC",
-    "slug": "notarc",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
-  "319": {
-    "name": "Gully System Pvt Ltd",
-    "slug": "gully-system-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "321": {
     "name": "Invayas Technologies Pvt. Ltd.",
@@ -1532,13 +1511,6 @@
     "status_label": "Published",
     "internships_count": 2
   },
-  "344": {
-    "name": "Pelwhiz Technologies Private Limited",
-    "slug": "pelwhiz-technologies-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
-  },
   "347": {
     "name": "MASTERVLSI",
     "slug": "mastervlsi",
@@ -1574,13 +1546,6 @@
     "status_label": "Published",
     "internships_count": 5
   },
-  "356": {
-    "name": "Rectopage",
-    "slug": "rectopage",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 2
-  },
   "358": {
     "name": "TALFOR Cyber Security & Digital Forensics",
     "slug": "talfor-cyber-security-digital-forensics",
@@ -1594,13 +1559,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 1
-  },
-  "360": {
-    "name": "Smart AI Technologies",
-    "slug": "smart-ai-technologies",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "362": {
     "name": "Apponix Technologies Private Limited",
@@ -1698,13 +1656,6 @@
     "slug": "ostech-apps-private-limited",
     "is_under_scrutiny": true,
     "status_label": "Published",
-    "internships_count": 1
-  },
-  "380": {
-    "name": "Bambhari",
-    "slug": "bambhari",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
     "internships_count": 1
   },
   "384": {
