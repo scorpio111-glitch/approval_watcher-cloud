@@ -4805,7 +4805,7 @@
     "name": "Springevening Private Limited",
     "slug": "springevening-private-limited",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "2743": {
@@ -7136,7 +7136,7 @@
     "name": "MAXVY Technologies Pvt Ltd",
     "slug": "maxvy-technologies-pvt-ltd",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 1
   },
   "8679": {
@@ -7984,7 +7984,7 @@
     "slug": "parrophins-private-ltd",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 1
+    "internships_count": 0
   },
   "12520": {
     "name": "JC Industries",
