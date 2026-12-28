@@ -1339,8 +1339,8 @@
   "289": {
     "name": "DTRI - Deshila Technology Research Institute",
     "slug": "dtri-deshila-technology-research-institute",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
     "internships_count": 2
   },
   "297": {
@@ -2761,7 +2761,7 @@
     "name": "iRecMan Software Services LLP",
     "slug": "irecman-software-services-llp",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "735": {
@@ -8752,6 +8752,13 @@
   "13804": {
     "name": "VTU CoE in Robotics, AI, Smart Manufacturing and 3D Printing",
     "slug": "vtu-coe-in-robotics-ai-smart-manufacturing-and-3d-printing",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "13807": {
+    "name": "Centre of Excellence in Signal and Information Processing",
+    "slug": "centre-of-excellence-in-signal-and-information-processing",
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
