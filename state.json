@@ -1609,6 +1609,13 @@
     "status_label": "Published",
     "internships_count": 1
   },
+  "383": {
+    "name": "ABHIMO TECHNOLOGIES PRIVATE LIMITED",
+    "slug": "abhimo-technologies-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 2
+  },
   "384": {
     "name": "HIEE Empowering Engineers Pvt Ltd",
     "slug": "hiee-empowering-engineers-pvt-ltd",
@@ -2551,7 +2558,7 @@
     "name": "THINK AHEAD INNOVATIONS PRIVATE LIMITED",
     "slug": "think-ahead-innovations-private-limited",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "670": {
@@ -5492,7 +5499,7 @@
     "slug": "kiet-technologies-private-limited",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 2
+    "internships_count": 0
   },
   "3473": {
     "name": "CADD MASTER DAVANAGERE",
@@ -5596,7 +5603,7 @@
     "name": "RAMA INNOVATIONS AND CREATIONS",
     "slug": "rama-innovations-and-creations",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 1
   },
   "3733": {
@@ -5695,7 +5702,7 @@
     "slug": "rgsm-builders-private-limited",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 1
+    "internships_count": 0
   },
   "3902": {
     "name": "INNOVISION BUILDING SAFETY & SECURITY PVT LTD",
