@@ -3303,6 +3303,13 @@
     "status_label": "Published",
     "internships_count": 1
   },
+  "891": {
+    "name": "Ligand Software Solutions",
+    "slug": "ligand-software-solutions",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "893": {
     "name": "Agamya Cyber Tech",
     "slug": "agamya-cyber-tech",
@@ -3651,7 +3658,7 @@
     "slug": "logic-cells-technologies",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 2
+    "internships_count": 1
   },
   "1008": {
     "name": "SANRADIANCE TECHNOLOGIES BANGALORE PVT LIMITED",
@@ -9483,6 +9490,13 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 0
+  },
+  "14216": {
+    "name": "Robust Materials Technology Private Limited",
+    "slug": "robust-materials-technology-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
   },
   "14247": {
     "name": "VTU Center of Excellence Cyberverse",
