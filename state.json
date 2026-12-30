@@ -4304,6 +4304,13 @@
     "status_label": "Published",
     "internships_count": 1
   },
+  "1266": {
+    "name": "INDATAAI PVT LTD",
+    "slug": "indataai-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "1269": {
     "name": "Mirza Hussain Technical Services (L.L,C)",
     "slug": "mirza-hussain-technical-services-llc",
@@ -5564,6 +5571,13 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "3313": {
+    "name": "EXELON CIRCUITS PRIVATE LIMITED",
+    "slug": "exelon-circuits-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
   "3314": {
     "name": "Carbine Systems Private Limited",
     "slug": "carbine-systems-private-limited",
@@ -5620,6 +5634,13 @@
     "status_label": "Published",
     "internships_count": 1
   },
+  "3358": {
+    "name": "Snipe Tech Pvt Ltd",
+    "slug": "snipe-tech-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 27
+  },
   "3366": {
     "name": "GRID R&D",
     "slug": "grid-rd",
@@ -5640,6 +5661,13 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 8
+  },
+  "3439": {
+    "name": "Chandana IT Solutions",
+    "slug": "chandana-it-solutions",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
   },
   "3443": {
     "name": "Rudraveer fitness pvt limited",
