@@ -398,6 +398,13 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "88": {
+    "name": "Cybersena(R&D) India Private Limited",
+    "slug": "cybersenard-india-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 4
+  },
   "90": {
     "name": "GN JERBI FOUNDATION NIDHI DST iTBI CENTER",
     "slug": "gn-jerbi-foundation-nidhi-dst-itbi-center",
@@ -8362,7 +8369,7 @@
     "slug": "techshiksha-foundation-for-young-minds",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 4
+    "internships_count": 6
   },
   "12590": {
     "name": "Edsol Informatics Pvt LTd",
@@ -8796,7 +8803,7 @@
     "slug": "aarya-plastopet",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 1
+    "internships_count": 0
   },
   "13052": {
     "name": "High Velocity Consulting",
