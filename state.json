@@ -1458,9 +1458,9 @@
   "333": {
     "name": "Impulse VLSI",
     "slug": "impulse-vlsi",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 7
   },
   "334": {
     "name": "Ved Construction & Coaching Academy",
@@ -2504,6 +2504,13 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
+  },
+  "630": {
+    "name": "VLSIGuru Learning Private Limited",
+    "slug": "vlsiguru-learning-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 4
   },
   "631": {
     "name": "OPQ Tech Pvt Ltd",
@@ -5232,7 +5239,7 @@
     "name": "NXTWISE IT PRIVATE LIMITED",
     "slug": "nxtwise-it-private-limited",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 1
   },
   "2944": {
@@ -9490,6 +9497,13 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
+  },
+  "13817": {
+    "name": "Invidit Technologies",
+    "slug": "invidit-technologies",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 8
   },
   "13828": {
     "name": "Triangle Innovations Private Limited",
