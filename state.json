@@ -697,7 +697,7 @@
     "slug": "campuspe",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 8
+    "internships_count": 5
   },
   "147": {
     "name": "City Designs",
@@ -6723,7 +6723,7 @@
     "name": "SUNSHINE CONTROLS",
     "slug": "sunshine-controls",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "6576": {
@@ -7633,7 +7633,7 @@
     "name": "Aerosight technologies Private Limited",
     "slug": "aerosight-technologies-private-limited",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 0
   },
   "9494": {
@@ -9167,7 +9167,7 @@
     "slug": "s-v-r-infra",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 1
+    "internships_count": 0
   },
   "13398": {
     "name": "Metgud TechHub",
