@@ -2865,9 +2865,9 @@
   "734": {
     "name": "iRecMan Software Services LLP",
     "slug": "irecman-software-services-llp",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
   },
   "735": {
     "name": "GLOBALKEMYA INDIA LLP",
@@ -9557,6 +9557,13 @@
   "14247": {
     "name": "VTU Center of Excellence Cyberverse",
     "slug": "vtu-center-of-excellence-cyberverse",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 1
+  },
+  "14698": {
+    "name": "LacNar Servicer LLP",
+    "slug": "lacnar-servicer-llp",
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
