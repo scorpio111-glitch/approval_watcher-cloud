@@ -410,7 +410,7 @@
     "slug": "theta-dynamics-private-limited",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 1
+    "internships_count": 0
   },
   "93": {
     "name": "VrishankSoft (OPC) PVT LTD",
@@ -467,13 +467,6 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 3
-  },
-  "102": {
-    "name": "BTI IGNITE INCUBATION COUNCIL",
-    "slug": "bti-ignite-incubation-council",
-    "is_under_scrutiny": true,
-    "status_label": "Published",
-    "internships_count": 0
   },
   "103": {
     "name": "X-WORKZ",
@@ -1517,13 +1510,6 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 6
-  },
-  "366": {
-    "name": "YQ14 Technologies Pvt Ltd",
-    "slug": "yq14-technologies-pvt-ltd",
-    "is_under_scrutiny": true,
-    "status_label": "Published",
-    "internships_count": 0
   },
   "367": {
     "name": "Agile Value Systems Private Limited",
@@ -8416,13 +8402,6 @@
   "12710": {
     "name": "Allians Prolearn Private Limited",
     "slug": "allians-prolearn-private-limited",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 1
-  },
-  "12715": {
-    "name": "SR' S ADYAPAN EDUTECH PRIVATE LIMITED",
-    "slug": "sr-s-adyapan-edutech-private-limited",
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 1
