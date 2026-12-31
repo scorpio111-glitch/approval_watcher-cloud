@@ -515,7 +515,7 @@
     "slug": "take-it-smart-opc-pvtltd",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 6
+    "internships_count": 4
   },
   "109": {
     "name": "INCANTO DYNAMICS PRIVATE LIMITED",
@@ -8255,9 +8255,9 @@
   "12450": {
     "name": "Adzye Technologies",
     "slug": "adzye-technologies",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 3
   },
   "12455": {
     "name": "ScholarLogic",
