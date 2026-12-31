@@ -1784,6 +1784,13 @@
     "status_label": "Re-submitted",
     "internships_count": 1
   },
+  "418": {
+    "name": "Genesis Training a unit of Genplus Training & Consulting Services PVT LTD",
+    "slug": "genesis-training-a-unit-of-genplus-training-consulting-services-pvt-ltd",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 12
+  },
   "424": {
     "name": "Dhiway Networks Private Limited",
     "slug": "dhiway-networks-private-limited",
@@ -8246,8 +8253,8 @@
     "internships_count": 1
   },
   "12450": {
-    "name": "Adzye Technologies Pvt Ltd",
-    "slug": "adzye-technologies-pvt-ltd",
+    "name": "Adzye Technologies",
+    "slug": "adzye-technologies",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 0
@@ -8600,7 +8607,7 @@
     "slug": "codelogs-technologies-llp",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 1
+    "internships_count": 0
   },
   "12886": {
     "name": "Imagex Technologies India Pvt Ltd",
