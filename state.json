@@ -846,13 +846,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "175": {
-    "name": "Karnataka German Technical Training Institutes (KGTTI) – Kalaburagi Campus.",
-    "slug": "karnataka-german-technical-training-institutes-kgtti-kalaburagi-campus",
-    "is_under_scrutiny": true,
-    "status_label": "Published",
-    "internships_count": 4
-  },
   "177": {
     "name": "Samika Training Hub",
     "slug": "samika-training-hub",
@@ -881,13 +874,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "186": {
-    "name": "Welcome to KGTTI Belagavi Training Centre – Belagavi.",
-    "slug": "welcome-to-kgtti-belagavi-training-centre-belagavi",
-    "is_under_scrutiny": true,
-    "status_label": "Published",
-    "internships_count": 8
-  },
   "187": {
     "name": "Arlig Technologies LLP",
     "slug": "arlig-technologies-llp",
@@ -902,13 +888,6 @@
     "status_label": "Published",
     "internships_count": 4
   },
-  "191": {
-    "name": "KARNATAKA GERMAN TECHNICAL TRAINING INSTITUTE HUBBALLI (KGTTI).",
-    "slug": "karnataka-german-technical-training-institute-hubballi-kgtti",
-    "is_under_scrutiny": true,
-    "status_label": "Published",
-    "internships_count": 10
-  },
   "192": {
     "name": "Dyashin Technosoft Pvt Ltd",
     "slug": "dyashin-technosoft-pvt-ltd",
@@ -922,13 +901,6 @@
     "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 0
-  },
-  "194": {
-    "name": "Karnataka German Technical Training Institutes (KGTTI) Gowribidanur",
-    "slug": "karnataka-german-technical-training-institutes-kgtti-gowribidanur",
-    "is_under_scrutiny": true,
-    "status_label": "Published",
-    "internships_count": 2
   },
   "195": {
     "name": "SKILL FACT",
@@ -979,13 +951,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "203": {
-    "name": "Karnataka German Technical Training Institutes (KGTTI) Bangaluru",
-    "slug": "karnataka-german-technical-training-institutes-kgtti-bangaluru",
-    "is_under_scrutiny": true,
-    "status_label": "Published",
-    "internships_count": 0
-  },
   "205": {
     "name": "Wish 2 Skill LLP",
     "slug": "wish-2-skill-llp",
@@ -1007,31 +972,10 @@
     "status_label": "Published",
     "internships_count": 6
   },
-  "208": {
-    "name": "Karnataka German Technical Training Institute (KGTTI) Mangaluru",
-    "slug": "karnataka-german-technical-training-institute-kgtti-mangaluru",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 2
-  },
-  "209": {
-    "name": "Karnataka German Technical Training Institute Extension Centre (KGTTI) - Karkala",
-    "slug": "karnataka-german-technical-training-institute-extension-centre-kgtti-karkala",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 5
-  },
   "210": {
     "name": "Uilatech LLP",
     "slug": "uilatech-llp",
     "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 2
-  },
-  "212": {
-    "name": "Karnataka German Technical Training Institutes (KGTTI) Mysuru",
-    "slug": "karnataka-german-technical-training-institutes-kgtti-mysuru",
-    "is_under_scrutiny": true,
     "status_label": "Published",
     "internships_count": 2
   },
@@ -1299,13 +1243,6 @@
     "slug": "asae-llp",
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
-    "internships_count": 1
-  },
-  "271": {
-    "name": "ZEPHVION PRIVATE LIMITED",
-    "slug": "zephvion-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Published",
     "internships_count": 1
   },
   "272": {
@@ -4387,13 +4324,6 @@
     "is_under_scrutiny": true,
     "status_label": "Re-submitted",
     "internships_count": 1
-  },
-  "1285": {
-    "name": "TECHNGLOBAL PRIVATE LIMITED",
-    "slug": "technglobal-private-limited",
-    "is_under_scrutiny": true,
-    "status_label": "Re-submitted",
-    "internships_count": 0
   },
   "1286": {
     "name": "Mitron Technologies and Innovations",
@@ -7886,7 +7816,7 @@
     "slug": "me-riise-foundation",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 3
+    "internships_count": 1
   },
   "10356": {
     "name": "Nagu Corporate Private Limited",
