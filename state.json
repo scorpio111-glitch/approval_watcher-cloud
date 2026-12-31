@@ -1784,13 +1784,6 @@
     "status_label": "Re-submitted",
     "internships_count": 1
   },
-  "418": {
-    "name": "Genesis Training a unit of Genplus Training & Consulting Services PVT LTD",
-    "slug": "genesis-training-a-unit-of-genplus-training-consulting-services-pvt-ltd",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 12
-  },
   "424": {
     "name": "Dhiway Networks Private Limited",
     "slug": "dhiway-networks-private-limited",
@@ -8839,6 +8832,13 @@
     "is_under_scrutiny": false,
     "status_label": "Published",
     "internships_count": 0
+  },
+  "13093": {
+    "name": "KGMSDC",
+    "slug": "kgmsdc",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 21
   },
   "13094": {
     "name": "Rekindle data analytics pvt ltd",
