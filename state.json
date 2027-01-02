@@ -615,13 +615,6 @@
     "status_label": "Published",
     "internships_count": 0
   },
-  "129": {
-    "name": "iRobo Automation Pvt Ltd",
-    "slug": "irobo-automation-pvt-ltd",
-    "is_under_scrutiny": false,
-    "status_label": "Published",
-    "internships_count": 6
-  },
   "130": {
     "name": "Ada Lovelace software Private Limted",
     "slug": "ada-lovelace-software-private-limted",
@@ -4182,7 +4175,7 @@
     "name": "Vevion Technology Services Pvt Ltd",
     "slug": "vevion-technology-services-pvt-ltd",
     "is_under_scrutiny": true,
-    "status_label": "Published",
+    "status_label": "Re-submitted",
     "internships_count": 1
   },
   "1243": {
