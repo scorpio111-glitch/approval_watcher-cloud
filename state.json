@@ -363,6 +363,13 @@
     "status_label": "Published",
     "internships_count": 0
   },
+  "80": {
+    "name": "Scontinent Technologies Private Limited",
+    "slug": "scontinent-technologies-private-limited",
+    "is_under_scrutiny": false,
+    "status_label": "Published",
+    "internships_count": 9
+  },
   "83": {
     "name": "EYYANI ELECTRIC MACHINES PVT LTD",
     "slug": "eyyani-electric-machines-pvt-ltd",
@@ -1684,7 +1691,7 @@
     "slug": "smps-electric-control-pvt-ltd",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 20
+    "internships_count": 21
   },
   "414": {
     "name": "iSignal Research Labs Private Limited",
@@ -8075,7 +8082,7 @@
     "slug": "mindflix360-technologies-pvt-ltd",
     "is_under_scrutiny": false,
     "status_label": "Published",
-    "internships_count": 8
+    "internships_count": 13
   },
   "12326": {
     "name": "Learn Confident",
